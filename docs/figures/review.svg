@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="235" viewBox="0 0 900 235" role="img" aria-labelledby="title description">
+  <title id="title">Two passes by one reviewer</title>
+  <desc id="description">In the first pass, the reviewing model works from the question and inputs. The candidate, argument and code are released for a second pass after the result is recorded.</desc>
+  <style>
+    text { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; font-size: 17px; fill: #202128; text-anchor: middle }
+    .paper { fill: #ffffff }
+    .ink { fill: #202128 }
+    .head { font-size: 18px; font-weight: 600; text-anchor: start }
+    .panel { font-size: 21px; font-weight: 700; text-anchor: start }
+    .small { font-size: 15px; fill: #50525e }
+    .label { font-size: 16px; font-weight: 600 }
+    .rule { fill: none; stroke: #202128; stroke-width: 1.35 }
+    .thin { fill: none; stroke: #a6a8b1; stroke-width: 1.1 }
+    .accent { fill: #861454 }
+    .trace { fill: none; stroke: #861454; stroke-width: 2.2 }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #0d1117 }
+      .ink, text { fill: #f0f1f5 }
+      .small { fill: #c2c4cd }
+      .rule { stroke: #f0f1f5 }
+      .thin { stroke: #777a86 }
+      .accent { fill: #f49ccb }
+      .trace { stroke: #f49ccb }
+    }
+  </style>
+  <rect class="paper" width="900" height="235"/>
+  <text class="panel" x="15" y="26">a</text><text class="head" x="39" y="26">Blinded replication</text><path class="thin" d="M15 37h405"/>
+  <text class="panel" x="444" y="26">b</text><text class="head" x="468" y="26">Adversarial review</text><path class="thin" d="M444 37h441"/>
+  <path class="rule" d="M42 110H200M218 110H374M392 110H557M575 110H728M746 110H866"/>
+  <path class="ink" d="M204 110l-8-4v8z"/>
+  <path class="ink" d="M378 110l-8-4v8z"/>
+  <path class="ink" d="M561 110l-8-4v8z"/>
+  <path class="ink" d="M732 110l-8-4v8z"/>
+  <path class="ink" d="M870 110l-8-4v8z"/>
+  <circle class="ink" cx="42" cy="110" r="5.1"/>
+  <circle class="ink" cx="216" cy="110" r="5.1"/>
+  <circle class="ink" cx="390" cy="110" r="5.1"/>
+  <circle class="ink" cx="573" cy="110" r="5.1"/>
+  <circle class="ink" cx="744" cy="110" r="5.1"/>
+  <text x="104" y="76">Question and data</text>
+  <text x="289" y="76">Independent result</text>
+  <text x="483" y="76">Comparison</text>
+  <text x="659" y="76">Proof analysis</text>
+  <text x="812" y="76">Assessment</text>
+  <text class="small" x="140" y="136">Computation</text>
+  <text class="small" x="302" y="136">Result</text>
+  <text class="small" x="480" y="136">Disclosure</text>
+  <text class="small" x="659" y="136">Counterexamples</text>
+  <text class="small" x="812" y="136">Scope</text>
+  <path class="trace" d="M42 188H422Q439 188 439 171V118"/>
+  <path class="accent" d="M439 111l-4 8h8z"/>
+  <g><circle class="accent" cx="42" cy="188" r="7"/><circle class="paper" cx="42" cy="188" r="3"/></g>
+  <text class="label" x="227" y="177">Candidate, argument, and code</text>
+  <text class="small" x="227" y="213">Withheld from Model B during replication</text>
+  <path class="thin" d="M448 188H878"/>
+  <text class="label" x="665" y="177">Adversarial review by Model B</text>
+  <text class="small" x="665" y="213">Comparison with the recorded result</text>
+</svg>

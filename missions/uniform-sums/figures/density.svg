@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="289" viewBox="0 0 900 289" role="img" aria-labelledby="title description">
+  <title id="title">The density-two boundary for a one-step test</title>
+  <desc id="description">The law with density two on [0.5, 0.75] and [1.25, 1.5]. These intervals are precisely where the stepped infimum exceeds the line of intercept eight thirds and slope minus four thirds, up to endpoints.</desc>
+  <style>
+    text { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; font-size: 17px; fill: #202128; text-anchor: middle }
+    .paper { fill: #ffffff }
+    .ink { fill: #202128 }
+    .head { font-size: 18px; font-weight: 600; text-anchor: start }
+    .panel { font-size: 21px; font-weight: 700; text-anchor: start }
+    .small { font-size: 15px; fill: #50525e }
+    .label { font-size: 16px; font-weight: 600 }
+    .rule { fill: none; stroke: #202128; stroke-width: 1.35 }
+    .thin { fill: none; stroke: #a6a8b1; stroke-width: 1.1 }
+    .accent { fill: #861454 }
+    .trace { fill: none; stroke: #861454; stroke-width: 2.2 }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #0d1117 }
+      .ink, text { fill: #f0f1f5 }
+      .small { fill: #c2c4cd }
+      .rule { stroke: #f0f1f5 }
+      .thin { stroke: #777a86 }
+      .accent { fill: #f49ccb }
+      .trace { stroke: #f49ccb }
+    }
+  </style>
+  <rect class="paper" width="900" height="289"/>
+  <text class="panel" x="15" y="26">a</text>
+  <text class="head" x="39" y="26">Density at the critical value</text>
+  <text class="panel" x="468" y="26">b</text>
+  <text class="head" x="493" y="26">Staircase and affine function</text>
+  <path class="thin" d="M15 37H430 M468 37H885"/>
+  <text x="27" y="226">0</text>
+  <text x="27" y="172">1</text>
+  <text x="27" y="118">2</text>
+  <path class="thin" stroke-dasharray="3 5" d="M47 112h368 M47 166h368"/>
+  <path class="rule" d="M47 64V220h368"/>
+  <path class="rule" d="M47 220v6"/>
+  <text x="47" y="246">0</text>
+  <path class="rule" d="M93 220v6"/>
+  <path class="rule" d="M139 220v6"/>
+  <text x="139" y="246">0.5</text>
+  <path class="rule" d="M185 220v6"/>
+  <path class="rule" d="M231 220v6"/>
+  <text x="231" y="246">1</text>
+  <path class="rule" d="M277 220v6"/>
+  <path class="rule" d="M323 220v6"/>
+  <text x="323" y="246">1.5</text>
+  <path class="rule" d="M369 220v6"/>
+  <path class="rule" d="M415 220v6"/>
+  <text x="415" y="246">2</text>
+  <text class="label" x="231" y="275">Sum</text>
+  <text x="483" y="226">0</text>
+  <text x="483" y="172">1</text>
+  <text x="483" y="118">2</text>
+  <path class="thin" stroke-dasharray="3 5" d="M503 112h368 M503 166h368"/>
+  <path class="rule" d="M503 64V220h368"/>
+  <path class="rule" d="M503 220v6"/>
+  <text x="503" y="246">0</text>
+  <path class="rule" d="M549 220v6"/>
+  <path class="rule" d="M595 220v6"/>
+  <text x="595" y="246">0.5</text>
+  <path class="rule" d="M641 220v6"/>
+  <path class="rule" d="M687 220v6"/>
+  <text x="687" y="246">1</text>
+  <path class="rule" d="M733 220v6"/>
+  <path class="rule" d="M779 220v6"/>
+  <text x="779" y="246">1.5</text>
+  <path class="rule" d="M825 220v6"/>
+  <path class="rule" d="M871 220v6"/>
+  <text x="871" y="246">2</text>
+  <text class="label" x="687" y="275">Sum</text>
+  <path class="accent" opacity=".19" d="M139 220V112H185V220Z M277 220V112H323V220Z"/>
+  <path class="trace" d="M47 220H139V112H185V220H277V112H323V220H415"/>
+  <path class="accent" opacity=".25" d="M595 112H641V148Z M733 166H779V202Z"/>
+  <path class="rule" style="stroke-width:2.9" d="M503 112H641M641 166H779M779 220H871"/>
+  <path class="thin" stroke-dasharray="4 4" d="M641 112V166 M779 166V220"/>
+  <path class="trace" stroke-dasharray="9 5" d="M503 76L871 220"/>
+  <path class="rule" d="M674 64h38"/>
+  <text class="small" x="751" y="69">Infimum</text>
+  <path class="trace" stroke-dasharray="9 5" d="M674 86h38"/>
+  <text class="small" x="748" y="91">Affine</text>
+</svg>

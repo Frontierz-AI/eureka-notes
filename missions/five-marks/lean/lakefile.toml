@@ -1,0 +1,11 @@
+name = "fivemarks"
+defaultTargets = ["FiveMarks"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.24.0"
+
+[[lean_lib]]
+name = "FiveMarks"
+roots = ["Rulers", "Lengths", "DTS5", "DTS6", "DTS7", "DTS8", "DTS9", "DTS10", "DTS11", "DTS12", "DTS13", "DTS14", "DTS15", "DTS16", "DTS17", "DTS18", "DTS19", "DTS20", "DTS21", "DTS22", "DTS23", "DTS24", "DTS25", "DTS26", "DTS27", "DTS28", "DTS29", "DTS30", "DTS23b"]

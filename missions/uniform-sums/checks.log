@@ -1,0 +1,7 @@
+Step representation and compactification {'initial zero': 715, 'direct infimum': 12656, 'final one': 715}
+Piecewise quadratic derivative {'directions': 1200, 'positive weight with ties': 123, 'positive weight with nonlast pair': 94, 'one-sided height zero': 217}
+Weighted graph inequality {'positive-degree graphs': 19214, 'sharper bound': 2880, 'equality': 2}
+Exact two-band maximizers 243
+Atomic constructions on grids of sizes three and four: 101 exact perturbations
+Grid 1/8, up to 5 thresholds {'admissible laws': 31, 'classified equalities': 15, 'law-staircase pairs': 24521}
+Grid 1/12, up to 4 thresholds {'admissible laws': 996, 'classified equalities': 136, 'law-staircase pairs': 1358544}

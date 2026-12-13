@@ -1,0 +1,53 @@
+# Geometric packing and illumination
+
+Erich Friedman’s [Packing Center](https://erich-friedman.github.io/packing/) lists twelve configurations by Pau Garcia-Milà. For 43 and 49 consecutive dominoes, an area bound and an integrality argument establish the minimum side length.
+
+## Published tables
+
+| Friedman’s table | Cases | Listed values | Sent to Erich Friedman |
+| --- | --- | --- | --- |
+| [Nearest-neighbor distances in a disk](https://erich-friedman.github.io/packing/maxcir/) | [41](points/41.txt), [44](points/44.txt), [49](points/49.txt) | 13.19165+, 13.63151+, 14.32625+ | 8 Dec 2026 |
+| [Consecutive dominoes](https://erich-friedman.github.io/packing/condominsqu/) | [43](dominoes/43.txt), [46](dominoes/46.txt), [49](dominoes/49.txt), [50](dominoes/50.txt) | 235, 260, 285, 295 | 9 and 12 Dec 2026 |
+| [Minimum light intensity in a disk](https://erich-friedman.github.io/packing/lightcir/) | [30](lights/30.txt), [35](lights/35.txt), [38](lights/38.txt) | 95.423+, 116.610+, 130.051+ | 9 Dec 2026 |
+| [Sum of circle radii in an ellipse](https://erich-friedman.github.io/packing/cirRell/) | [44](ellipses/44.txt), [45](ellipses/45.txt) | 6.13056+, 6.19709+ | 9 Dec 2026 |
+
+## Consecutive dominoes
+
+For each integer $k$ from 1 through $n$, place a rectangle of dimensions $k \times 2k$ inside a common square. The interiors must be disjoint. A rectangle may rotate by a quarter turn, keeping its edges parallel to the sides of the square.
+
+| Rectangles | Lower bound on side | Verified side | Remaining gap |
+| ---: | ---: | ---: | ---: |
+| 43 | 235 | [235](dominoes/43.txt) | 0 |
+| 46 | 259 | [260](dominoes/46.txt) | 1 |
+| 49 | 285 | [285](dominoes/49.txt) | 0 |
+| 50 | 294 | [295](dominoes/50.txt) | 1 |
+
+![Axis-parallel packing of rectangles of sizes 1 × 2 through 49 × 98 in a square of side 285](figures/packing.svg)
+
+### Optimality for 43 and 49 pieces
+
+A CP-SAT search improved a layout of side 286 by moving a subset of rectangles to accommodate a missing piece. The [resulting coordinates](dominoes/49.txt) establish feasibility at side 285.
+
+The total area is $2\sum_{k=1}^{49}k^2=80{,}850$, whereas $284^2=80{,}656$. To exclude real side lengths between 284 and 285, place the lower-left corner of the containing square at the origin and round each lower-left rectangle coordinate down. Whenever two rectangles are separated horizontally, integer width $w$ gives
+
+$$
+x+w\le x'\quad\Longrightarrow\quad \lfloor x\rfloor+w\le \lfloor x'\rfloor.
+$$
+
+Vertical separations and boundary constraints are preserved in the same way. Each pair retains a separating axis. Consequently, any packing of side $s$ yields one of side $\lfloor s\rfloor$. The area inequality now excludes every side below 285. The same argument gives the minimum of 235 for 43 rectangles.
+
+For 46 and 50 rectangles, the unresolved cases are sides 259 and 294, respectively.
+
+## Other objectives
+
+For points in the unit disk, the objective is the sum of the nearest-neighbor distances. For lights, it is the minimum over the disk of the sum of inverse squared distances to the sources. The ellipse problem maximizes the sum of radii of disjoint disks in an ellipse of perimeter at most $2\pi$.
+
+## Verification
+
+The [verifier](verify.py) reads decimal coordinates as rational numbers. The [certificate derivations](bounds.md) cover containment, perimeter, and the minimum light intensity over the entire disk.
+
+~~~sh
+python3 -B missions/packing/verify.py
+~~~
+
+The [49-piece entry](dominoes/49.txt) was revised from 286 to 285 on 12 December 2026. [Correspondence and dates](../../docs/RECORD.md).

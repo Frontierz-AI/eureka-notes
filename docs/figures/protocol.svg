@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="266" viewBox="0 0 900 266" role="img" aria-labelledby="title description">
+  <title id="title">Eureka Notes research protocol</title>
+  <desc id="description">Model A proposes correspondences between methods and open questions. A researcher selects a problem and develops a candidate solution with Model A. Model B conducts an adversarial review.</desc>
+  <style>
+    text { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; font-size: 17px; fill: #202128; text-anchor: middle }
+    .paper { fill: #ffffff }
+    .ink { fill: #202128 }
+    .head { font-size: 18px; font-weight: 600; text-anchor: start }
+    .panel { font-size: 21px; font-weight: 700; text-anchor: start }
+    .small { font-size: 15px; fill: #50525e }
+    .label { font-size: 16px; font-weight: 600 }
+    .rule { fill: none; stroke: #202128; stroke-width: 1.35 }
+    .thin { fill: none; stroke: #a6a8b1; stroke-width: 1.1 }
+    .accent { fill: #861454 }
+    .trace { fill: none; stroke: #861454; stroke-width: 2.2 }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #0d1117 }
+      .ink, text { fill: #f0f1f5 }
+      .small { fill: #c2c4cd }
+      .rule { stroke: #f0f1f5 }
+      .thin { stroke: #777a86 }
+      .accent { fill: #f49ccb }
+      .trace { stroke: #f49ccb }
+    }
+  </style>
+  <rect class="paper" width="900" height="266"/>
+  <text class="panel" x="15" y="26">a</text><text class="head" x="39" y="26">Survey and matching</text><path class="thin" d="M15 37h255"/>
+  <text class="panel" x="294" y="26">b</text><text class="head" x="318" y="26">Investigation</text><path class="thin" d="M294 37h278"/>
+  <text class="panel" x="596" y="26">c</text><text class="head" x="620" y="26">Adversarial review</text><path class="thin" d="M596 37h289"/>
+  <text class="small" x="66" y="67">Methods</text>
+  <text class="small" x="219" y="67">Questions</text>
+  <path class="thin" d="M66 89C133 89 152 110 219 110M66 89C133 89 152 173 219 173M66 110C133 110 152 110 219 110M66 110C133 110 152 194 219 194M66 131C133 131 152 89 219 89M66 152C133 152 152 89 219 89M66 152C133 152 152 194 219 194M66 173C133 173 152 131 219 131M66 173C133 173 152 194 219 194M66 194C133 194 152 110 219 110M66 194C133 194 152 173 219 173"/>
+  <path class="trace" d="M66 110C133 110 152 152 219 152H309"/>
+  <path class="accent" d="M314 152l-8-4v8z"/>
+  <circle class="ink" cx="66" cy="89" r="4"/>
+  <circle class="ink" cx="219" cy="89" r="4"/>
+  <g><circle class="accent" cx="66" cy="110" r="7"/><circle class="paper" cx="66" cy="110" r="3"/></g>
+  <circle class="ink" cx="219" cy="110" r="4"/>
+  <circle class="ink" cx="66" cy="131" r="4"/>
+  <circle class="ink" cx="219" cy="131" r="4"/>
+  <circle class="ink" cx="66" cy="152" r="4"/>
+  <g><circle class="accent" cx="219" cy="152" r="7"/><circle class="paper" cx="219" cy="152" r="3"/></g>
+  <circle class="ink" cx="66" cy="173" r="4"/>
+  <circle class="ink" cx="219" cy="173" r="4"/>
+  <circle class="ink" cx="66" cy="194" r="4"/>
+  <circle class="ink" cx="219" cy="194" r="4"/>
+  <text class="label" x="142" y="226">Model A</text>
+  <text class="small" x="142" y="248">Proposed correspondences</text>
+  <path class="rule" d="M323 152H460M475 152H636M651 152H799"/>
+  <path class="ink" d="M463 152l-8-4v8z"/>
+  <path class="ink" d="M639 152l-8-4v8z"/>
+  <path class="ink" d="M802 152l-8-4v8z"/>
+  <path class="thin" d="M323 112V152M475 152V199M651 110V152M814 152V199"/>
+  <circle class="ink" cx="323" cy="152" r="5.1"/>
+  <circle class="ink" cx="475" cy="152" r="5.1"/>
+  <circle class="ink" cx="651" cy="152" r="5.1"/>
+  <circle class="ink" cx="814" cy="152" r="5.1"/>
+  <text class="label" x="327" y="83">Researcher</text>
+  <text class="small" x="327" y="104">Problem selection</text>
+  <text class="label" x="475" y="226">Researcher + Model A</text>
+  <text class="small" x="475" y="248">Candidate solution</text>
+  <text class="label" x="651" y="66">Model B</text>
+  <text class="small" x="651" y="86">Counterexamples</text>
+  <text class="small" x="651" y="105">Proof analysis</text>
+  <text class="label" x="814" y="226">Researcher</text>
+  <text class="small" x="814" y="248">Assessment</text>
+  <path class="rule" d="M814 145V124Q814 117 807 117H482Q475 117 475 124V137" stroke-dasharray="5 4"/>
+  <path class="ink" d="M475 143l-4-8h8z"/>
+  <text class="small" x="509" y="106">Revision</text>
+</svg>

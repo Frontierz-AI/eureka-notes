@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+.venv/
+.lake/
+__pycache__/
+*.pyc
+missions/permutation-x-rays/count
+missions/permutation-x-rays/graphs

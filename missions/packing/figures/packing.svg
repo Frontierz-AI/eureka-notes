@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="790" viewBox="0 0 790 790" role="img" aria-labelledby="title description">
+  <title id="title">Forty-nine rectangles in a square of side 285</title>
+  <desc id="description">Each label denotes the short edge of a rectangle. Unoccupied area is gray. The original origin is at the lower left.</desc>
+  <style>
+    text { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; font-size: 17px; fill: #202128; text-anchor: middle }
+    .paper { fill: #ffffff }
+    .ink { fill: #202128 }
+    .head { font-size: 18px; font-weight: 600; text-anchor: start }
+    .panel { font-size: 21px; font-weight: 700; text-anchor: start }
+    .small { font-size: 15px; fill: #50525e }
+    .label { font-size: 16px; font-weight: 600 }
+    .rule { fill: none; stroke: #202128; stroke-width: 1.35 }
+    .thin { fill: none; stroke: #a6a8b1; stroke-width: 1.1 }
+    .accent { fill: #861454 }
+    .trace { fill: none; stroke: #861454; stroke-width: 2.2 }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #0d1117 }
+      .ink, text { fill: #f0f1f5 }
+      .small { fill: #c2c4cd }
+      .rule { stroke: #f0f1f5 }
+      .thin { stroke: #777a86 }
+      .accent { fill: #f49ccb }
+      .trace { stroke: #f49ccb }
+    }
+  </style>
+  <rect class="paper" width="790" height="790"/>
+  <g transform="translate(48 18) scale(2.5)">
+  <path d="M0 0H285V285H0Z" fill="#9699a4"/>
+  <rect class="paper" x="45" y="139" width="2" height="1"/>
+  <rect class="paper" x="96" y="203" width="2" height="4"/>
+  <rect class="paper" x="98" y="180" width="6" height="3"/>
+  <rect class="paper" x="158" y="129" width="8" height="4"/>
+  <rect class="paper" x="0" y="195" width="10" height="5"/>
+  <rect class="paper" x="157" y="135" width="6" height="12"/>
+  <rect class="paper" x="74" y="140" width="14" height="7"/>
+  <rect class="paper" x="133" y="76" width="16" height="8"/>
+  <rect class="paper" x="148" y="129" width="9" height="18"/>
+  <rect class="paper" x="0" y="200" width="10" height="20"/>
+  <rect class="paper" x="77" y="118" width="11" height="22"/>
+  <rect class="paper" x="98" y="183" width="12" height="24"/>
+  <rect class="paper" x="60" y="195" width="13" height="26"/>
+  <rect class="paper" x="58" y="221" width="14" height="28"/>
+  <rect class="paper" x="226" y="173" width="15" height="30"/>
+  <rect class="paper" x="133" y="84" width="16" height="32"/>
+  <rect class="paper" x="149" y="94" width="17" height="34"/>
+  <rect class="paper" x="38" y="140" width="36" height="18"/>
+  <rect class="paper" x="0" y="139" width="38" height="19"/>
+  <rect class="paper" x="149" y="74" width="40" height="20"/>
+  <rect class="paper" x="77" y="75" width="21" height="42"/>
+  <rect class="paper" x="241" y="181" width="44" height="22"/>
+  <rect class="paper" x="73" y="195" width="23" height="46"/>
+  <rect class="paper" x="74" y="147" width="24" height="48"/>
+  <rect class="paper" x="10" y="195" width="50" height="25"/>
+  <rect class="paper" x="46" y="49" width="52" height="26"/>
+  <rect class="paper" x="110" y="180" width="54" height="27"/>
+  <rect class="paper" x="133" y="46" width="56" height="28"/>
+  <rect class="paper" x="0" y="220" width="58" height="29"/>
+  <rect class="paper" x="88" y="117" width="60" height="30"/>
+  <rect class="paper" x="164" y="172" width="62" height="31"/>
+  <rect class="paper" x="45" y="75" width="32" height="64"/>
+  <rect class="paper" x="98" y="147" width="66" height="33"/>
+  <rect class="paper" x="96" y="207" width="68" height="34"/>
+  <rect class="paper" x="98" y="47" width="35" height="70"/>
+  <rect class="paper" x="0" y="249" width="72" height="36"/>
+  <rect class="paper" x="0" y="158" width="74" height="37"/>
+  <rect class="paper" x="166" y="95" width="76" height="38"/>
+  <rect class="paper" x="164" y="133" width="78" height="39"/>
+  <rect class="paper" x="164" y="203" width="80" height="40"/>
+  <rect class="paper" x="244" y="203" width="41" height="82"/>
+  <rect class="paper" x="160" y="243" width="84" height="42"/>
+  <rect class="paper" x="242" y="95" width="43" height="86"/>
+  <rect class="paper" x="72" y="241" width="88" height="44"/>
+  <rect class="paper" x="0" y="49" width="45" height="90"/>
+  <rect class="paper" x="99" y="0" width="92" height="46"/>
+  <rect class="paper" x="191" y="0" width="94" height="47"/>
+  <rect class="paper" x="189" y="47" width="96" height="48"/>
+  <rect class="paper" x="0" y="0" width="98" height="49"/>
+  <path class="rule" style="stroke-width:.4" d="M45 139h2v1h-2zM96 203h2v4h-2zM98 180h6v3h-6zM158 129h8v4h-8zM0 195h10v5h-10zM157 135h6v12h-6zM74 140h14v7h-14zM133 76h16v8h-16zM148 129h9v18h-9zM0 200h10v20h-10zM77 118h11v22h-11zM98 183h12v24h-12zM60 195h13v26h-13zM58 221h14v28h-14zM226 173h15v30h-15zM133 84h16v32h-16zM149 94h17v34h-17zM38 140h36v18h-36zM0 139h38v19h-38zM149 74h40v20h-40zM77 75h21v42h-21zM241 181h44v22h-44zM73 195h23v46h-23zM74 147h24v48h-24zM10 195h50v25h-50zM46 49h52v26h-52zM110 180h54v27h-54zM133 46h56v28h-56zM0 220h58v29h-58zM88 117h60v30h-60zM164 172h62v31h-62zM45 75h32v64h-32zM98 147h66v33h-66zM96 207h68v34h-68zM98 47h35v70h-35zM0 249h72v36h-72zM0 158h74v37h-74zM166 95h76v38h-76zM164 133h78v39h-78zM164 203h80v40h-80zM244 203h41v82h-41zM160 243h84v42h-84zM242 95h43v86h-43zM72 241h88v44h-88zM0 49h45v90h-45zM99 0h92v46h-92zM191 0h94v47h-94zM189 47h96v48h-96zM0 0h98v49h-98z"/>
+  <text x="46" y="139.75" style="font-size:0.70px">1</text>
+  <text x="97" y="205.49" style="font-size:1.40px">2</text>
+  <text x="101" y="182.24" style="font-size:2.10px">3</text>
+  <text x="162" y="131.98" style="font-size:2.80px">4</text>
+  <text x="5" y="198.72" style="font-size:3.50px">5</text>
+  <text x="160" y="142.47" style="font-size:4.20px">6</text>
+  <text x="81" y="145.22" style="font-size:4.90px">7</text>
+  <text x="141" y="81.96" style="font-size:5.60px">8</text>
+  <text x="152.5" y="140.21" style="font-size:6.30px">9</text>
+  <text x="5" y="212.38" style="font-size:6.80px">10</text>
+  <text x="82.5" y="131.38" style="font-size:6.80px">11</text>
+  <text x="104" y="197.38" style="font-size:6.80px">12</text>
+  <text x="66.5" y="210.38" style="font-size:6.80px">13</text>
+  <text x="65" y="237.38" style="font-size:6.80px">14</text>
+  <text x="233.5" y="190.38" style="font-size:6.80px">15</text>
+  <text x="141" y="102.38" style="font-size:6.80px">16</text>
+  <text x="157.5" y="113.38" style="font-size:6.80px">17</text>
+  <text x="56" y="151.38" style="font-size:6.80px">18</text>
+  <text x="19" y="150.88" style="font-size:6.80px">19</text>
+  <text x="169" y="86.38" style="font-size:6.80px">20</text>
+  <text x="87.5" y="98.38" style="font-size:6.80px">21</text>
+  <text x="263" y="194.38" style="font-size:6.80px">22</text>
+  <text x="84.5" y="220.38" style="font-size:6.80px">23</text>
+  <text x="86" y="173.38" style="font-size:6.80px">24</text>
+  <text x="35" y="209.88" style="font-size:6.80px">25</text>
+  <text x="72" y="64.38" style="font-size:6.80px">26</text>
+  <text x="137" y="195.88" style="font-size:6.80px">27</text>
+  <text x="161" y="62.38" style="font-size:6.80px">28</text>
+  <text x="29" y="236.88" style="font-size:6.80px">29</text>
+  <text x="118" y="134.38" style="font-size:6.80px">30</text>
+  <text x="195" y="189.88" style="font-size:6.80px">31</text>
+  <text x="61" y="109.38" style="font-size:6.80px">32</text>
+  <text x="131" y="165.88" style="font-size:6.80px">33</text>
+  <text x="130" y="226.38" style="font-size:6.80px">34</text>
+  <text x="115.5" y="84.38" style="font-size:6.80px">35</text>
+  <text x="36" y="269.38" style="font-size:6.80px">36</text>
+  <text x="37" y="178.88" style="font-size:6.80px">37</text>
+  <text x="204" y="116.38" style="font-size:6.80px">38</text>
+  <text x="203" y="154.88" style="font-size:6.80px">39</text>
+  <text x="204" y="225.38" style="font-size:6.80px">40</text>
+  <text x="264.5" y="246.38" style="font-size:6.80px">41</text>
+  <text x="202" y="266.38" style="font-size:6.80px">42</text>
+  <text x="263.5" y="140.38" style="font-size:6.80px">43</text>
+  <text x="116" y="265.38" style="font-size:6.80px">44</text>
+  <text x="22.5" y="96.38" style="font-size:6.80px">45</text>
+  <text x="145" y="25.38" style="font-size:6.80px">46</text>
+  <text x="238" y="25.88" style="font-size:6.80px">47</text>
+  <text x="237" y="73.38" style="font-size:6.80px">48</text>
+  <text x="49" y="26.88" style="font-size:6.80px">49</text>
+  </g>
+  <path class="rule" d="M48 18H760.5V730.5H48Z"/>
+  <path class="rule" d="M48 731v6M47 730.5h-6"/>
+  <text class="small" x="48" y="756">0</text>
+  <text class="small" x="22" y="735.5">0</text>
+  <path class="rule" d="M173 731v6M47 605.5h-6"/>
+  <text class="small" x="173" y="756">50</text>
+  <text class="small" x="22" y="610.5">50</text>
+  <path class="rule" d="M298 731v6M47 480.5h-6"/>
+  <text class="small" x="298" y="756">100</text>
+  <text class="small" x="22" y="485.5">100</text>
+  <path class="rule" d="M423 731v6M47 355.5h-6"/>
+  <text class="small" x="423" y="756">150</text>
+  <text class="small" x="22" y="360.5">150</text>
+  <path class="rule" d="M548 731v6M47 230.5h-6"/>
+  <text class="small" x="548" y="756">200</text>
+  <text class="small" x="22" y="235.5">200</text>
+  <path class="rule" d="M673 731v6M47 105.5h-6"/>
+  <text class="small" x="673" y="756">250</text>
+  <text class="small" x="22" y="110.5">250</text>
+  <path class="rule" d="M760.5 731v6M47 18h-6"/>
+  <text class="small" x="760.5" y="756">285</text>
+  <text class="small" x="22" y="23">285</text>
+</svg>

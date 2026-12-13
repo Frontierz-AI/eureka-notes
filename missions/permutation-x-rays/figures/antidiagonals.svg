@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="326" viewBox="0 0 900 326" role="img" aria-labelledby="title description">
+  <title id="title">A uniquely determined permutation of order nine</title>
+  <desc id="description">Rows and columns are numbered from one. The marked cells give columns 6, 4, 9, 2, 8, 1, 7, 5 and 3. The last three occupied antidiagonals have multiplicities 2, 2 and 1.</desc>
+  <style>
+    text { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; font-size: 17px; fill: #202128; text-anchor: middle }
+    .paper { fill: #ffffff }
+    .ink { fill: #202128 }
+    .head { font-size: 18px; font-weight: 600; text-anchor: start }
+    .panel { font-size: 21px; font-weight: 700; text-anchor: start }
+    .small { font-size: 15px; fill: #50525e }
+    .label { font-size: 16px; font-weight: 600 }
+    .rule { fill: none; stroke: #202128; stroke-width: 1.35 }
+    .thin { fill: none; stroke: #a6a8b1; stroke-width: 1.1 }
+    .accent { fill: #861454 }
+    .trace { fill: none; stroke: #861454; stroke-width: 2.2 }
+    .diagonal { fill: none; stroke: #a75982; stroke-dasharray: 4 3; stroke-width: 1.5 }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #0d1117 }
+      .ink, text { fill: #f0f1f5 }
+      .small { fill: #c2c4cd }
+      .rule { stroke: #f0f1f5 }
+      .thin { stroke: #777a86 }
+      .accent { fill: #f49ccb }
+      .trace { stroke: #f49ccb }
+    }
+  </style>
+  <rect class="paper" width="900" height="326"/>
+  <text class="panel" x="15" y="26">a</text>
+  <text class="head" x="39" y="26">Permutation matrix</text>
+  <text class="panel" x="339" y="26">b</text>
+  <text class="head" x="364" y="26">Antidiagonal sums</text>
+  <path class="thin" d="M15 37H310 M339 37H885"/>
+  <text class="small" x="73" y="61">1</text>
+  <text class="small" x="41" y="87">1</text>
+  <text class="small" x="99" y="61">2</text>
+  <text class="small" x="41" y="113">2</text>
+  <path class="thin" d="M86 69v234 M60 95h234"/>
+  <text class="small" x="125" y="61">3</text>
+  <text class="small" x="41" y="139">3</text>
+  <path class="thin" d="M112 69v234 M60 121h234"/>
+  <text class="small" x="151" y="61">4</text>
+  <text class="small" x="41" y="165">4</text>
+  <path class="thin" d="M138 69v234 M60 147h234"/>
+  <text class="small" x="177" y="61">5</text>
+  <text class="small" x="41" y="191">5</text>
+  <path class="thin" d="M164 69v234 M60 173h234"/>
+  <text class="small" x="203" y="61">6</text>
+  <text class="small" x="41" y="217">6</text>
+  <path class="thin" d="M190 69v234 M60 199h234"/>
+  <text class="small" x="229" y="61">7</text>
+  <text class="small" x="41" y="243">7</text>
+  <path class="thin" d="M216 69v234 M60 225h234"/>
+  <text class="small" x="255" y="61">8</text>
+  <text class="small" x="41" y="269">8</text>
+  <path class="thin" d="M242 69v234 M60 251h234"/>
+  <text class="small" x="281" y="61">9</text>
+  <text class="small" x="41" y="295">9</text>
+  <path class="thin" d="M268 69v234 M60 277h234"/>
+  <path class="rule" d="M60 69h234v234H60Z"/>
+  <path class="diagonal" d="M112 303L294 121"/>
+  <path class="diagonal" d="M138 303L294 147"/>
+  <path class="diagonal" d="M164 303L294 173"/>
+  <circle class="ink" cx="203" cy="82" r="7.3"/>
+  <circle class="ink" cx="151" cy="108" r="7.3"/>
+  <circle class="accent" cx="281" cy="134" r="7.3"/>
+  <circle class="ink" cx="99" cy="160" r="7.3"/>
+  <circle class="accent" cx="255" cy="186" r="7.3"/>
+  <circle class="ink" cx="73" cy="212" r="7.3"/>
+  <circle class="accent" cx="229" cy="238" r="7.3"/>
+  <circle class="accent" cx="177" cy="264" r="7.3"/>
+  <circle class="accent" cx="125" cy="290" r="7.3"/>
+  <text class="small" x="359" y="245">0</text>
+  <path class="rule" d="M374 240H880"/>
+  <text class="small" x="359" y="172">1</text>
+  <path class="thin" d="M374 167H880"/>
+  <text class="small" x="359" y="99">2</text>
+  <path class="thin" d="M374 94H880"/>
+  <text class="small" x="387" y="264">1</text>
+  <circle class="ink" cx="387" cy="240" r="2.4"/>
+  <text class="small" x="417" y="264">2</text>
+  <circle class="ink" cx="417" cy="240" r="2.4"/>
+  <text class="small" x="447" y="264">3</text>
+  <circle class="ink" cx="447" cy="240" r="2.4"/>
+  <text class="small" x="477" y="264">4</text>
+  <circle class="ink" cx="477" cy="240" r="2.4"/>
+  <text class="small" x="507" y="264">5</text>
+  <rect class="ink" x="499" y="94" width="16" height="146"/>
+  <text class="small" x="537" y="264">6</text>
+  <rect class="ink" x="529" y="94" width="16" height="146"/>
+  <text class="small" x="567" y="264">7</text>
+  <circle class="ink" cx="567" cy="240" r="2.4"/>
+  <text class="small" x="597" y="264">8</text>
+  <circle class="ink" cx="597" cy="240" r="2.4"/>
+  <text class="small" x="627" y="264">9</text>
+  <circle class="ink" cx="627" cy="240" r="2.4"/>
+  <text class="small" x="657" y="264">10</text>
+  <circle class="ink" cx="657" cy="240" r="2.4"/>
+  <text class="label accent" x="687" y="264">11</text>
+  <rect class="accent" x="679" y="94" width="16" height="146"/>
+  <text class="label accent" x="717" y="264">12</text>
+  <rect class="accent" x="709" y="94" width="16" height="146"/>
+  <text class="label accent" x="747" y="264">13</text>
+  <rect class="accent" x="739" y="167" width="16" height="73"/>
+  <text class="small" x="777" y="264">14</text>
+  <circle class="ink" cx="777" cy="240" r="2.4"/>
+  <text class="small" x="807" y="264">15</text>
+  <circle class="ink" cx="807" cy="240" r="2.4"/>
+  <text class="small" x="837" y="264">16</text>
+  <circle class="ink" cx="837" cy="240" r="2.4"/>
+  <text class="small" x="867" y="264">17</text>
+  <circle class="ink" cx="867" cy="240" r="2.4"/>
+  <path class="trace" d="M681 78v-8h72v8"/>
+  <text class="label accent" x="717" y="61">Run of length 3</text>
+  <text class="label" x="628" y="297">Antidiagonal index   i + j − 1</text>
+</svg>

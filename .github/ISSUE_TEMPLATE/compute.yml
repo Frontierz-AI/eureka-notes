@@ -1,0 +1,44 @@
+name: Offer computing resources
+description: Offer model access, inference credits, computing time, or independent execution.
+title: "[Computing] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This proposal will be public. Omit credentials, private links, contact details, and billing information.
+  - type: input
+    id: institution
+    attributes:
+      label: Institution or program
+      description: Give the name or a public program link if you can share it.
+  - type: dropdown
+    id: resource
+    attributes:
+      label: Available resources
+      multiple: true
+      options:
+        - AI model access
+        - API or inference credits
+        - CPU or high-memory nodes
+        - GPU time or hosted pods
+        - Independent execution by the institution
+        - Other research infrastructure
+    validations:
+      required: true
+  - type: textarea
+    id: capacity
+    attributes:
+      label: Estimated capacity and availability
+      description: Include an approximate allowance, limits, available dates, and relevant hardware or model versions.
+    validations:
+      required: true
+  - type: textarea
+    id: restrictions
+    attributes:
+      label: Conditions of use
+      description: Describe eligibility, access procedures, data handling, publication terms, and acknowledgment preferences.
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scientific interests
+      description: Mention a mission or type of investigation you would like to support, or indicate a general allocation.

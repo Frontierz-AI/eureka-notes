@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="258" viewBox="0 0 900 258" role="img" aria-labelledby="title description">
+  <title id="title">The ordered antidiagonal labels on the boundary path</title>
+  <desc id="description">The steps run from 0 to 9. Restricting to labels 11 through 13 leaves 13, 12, 12, 11, 11 in descending order. Each gap between the two occurrences of 12 or 11 has net displacement minus one.</desc>
+  <style>
+    text { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; font-size: 17px; fill: #202128; text-anchor: middle }
+    .paper { fill: #ffffff }
+    .ink { fill: #202128 }
+    .head { font-size: 18px; font-weight: 600; text-anchor: start }
+    .panel { font-size: 21px; font-weight: 700; text-anchor: start }
+    .small { font-size: 15px; fill: #50525e }
+    .label { font-size: 16px; font-weight: 600 }
+    .rule { fill: none; stroke: #202128; stroke-width: 1.35 }
+    .thin { fill: none; stroke: #a6a8b1; stroke-width: 1.1 }
+    .accent { fill: #861454 }
+    .trace { fill: none; stroke: #861454; stroke-width: 2.2 }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #0d1117 }
+      .ink, text { fill: #f0f1f5 }
+      .small { fill: #c2c4cd }
+      .rule { stroke: #f0f1f5 }
+      .thin { stroke: #777a86 }
+      .accent { fill: #f49ccb }
+      .trace { stroke: #f49ccb }
+    }
+  </style>
+  <rect class="paper" width="900" height="258"/>
+  <text class="panel" x="15" y="26">a</text>
+  <text class="head" x="39" y="26">Boundary path for the permutation of order nine</text>
+  <path class="thin" d="M15 37H885"/>
+  <circle class="rule" cx="45" cy="93" r="15"/>
+  <text class="label" x="45" y="99">0</text>
+  <path class="rule" d="M62 93h56m-7 -4l7 4 -7 4"/>
+  <text class="small" x="90" y="76">6</text>
+  <circle class="rule" cx="135" cy="93" r="15"/>
+  <text class="label" x="135" y="99">6</text>
+  <path class="trace" d="M152 93h56m-7 -4l7 4 -7 4"/>
+  <text class="label accent" x="180" y="76">13</text>
+  <circle class="rule" cx="225" cy="93" r="15"/>
+  <text class="label" x="225" y="99">7</text>
+  <path class="trace" d="M242 93h56m-7 -4l7 4 -7 4"/>
+  <text class="label accent" x="270" y="76">12</text>
+  <circle class="rule" cx="315" cy="93" r="15"/>
+  <text class="label" x="315" y="99">5</text>
+  <path class="rule" d="M332 93h56m-7 -4l7 4 -7 4"/>
+  <text class="small" x="360" y="76">6</text>
+  <circle class="rule" cx="405" cy="93" r="15"/>
+  <text class="label" x="405" y="99">1</text>
+  <path class="rule" d="M422 93h56m-7 -4l7 4 -7 4"/>
+  <text class="small" x="450" y="76">5</text>
+  <circle class="rule" cx="495" cy="93" r="15"/>
+  <text class="label" x="495" y="99">4</text>
+  <path class="trace" d="M512 93h56m-7 -4l7 4 -7 4"/>
+  <text class="label accent" x="540" y="76">12</text>
+  <circle class="rule" cx="585" cy="93" r="15"/>
+  <text class="label" x="585" y="99">8</text>
+  <path class="trace" d="M602 93h56m-7 -4l7 4 -7 4"/>
+  <text class="label accent" x="630" y="76">11</text>
+  <circle class="rule" cx="675" cy="93" r="15"/>
+  <text class="label" x="675" y="99">3</text>
+  <path class="rule" d="M692 93h56m-7 -4l7 4 -7 4"/>
+  <text class="small" x="720" y="76">5</text>
+  <circle class="rule" cx="765" cy="93" r="15"/>
+  <text class="label" x="765" y="99">2</text>
+  <path class="trace" d="M782 93h56m-7 -4l7 4 -7 4"/>
+  <text class="label accent" x="810" y="76">11</text>
+  <circle class="rule" cx="855" cy="93" r="15"/>
+  <text class="label" x="855" y="99">9</text>
+  <text class="panel" x="15" y="148">b</text>
+  <text class="head" x="39" y="148">Labels in the run</text>
+  <text class="panel" x="310" y="148">c</text>
+  <text class="head" x="334" y="148">Gaps between paired steps</text>
+  <path class="thin" d="M15 158H278 M310 158H885"/>
+  <text class="label accent" x="49" y="189">13</text>
+  <text class="label accent" x="110" y="189">12</text>
+  <text class="label accent" x="151" y="189">12</text>
+  <text class="label accent" x="202" y="189">11</text>
+  <text class="label accent" x="243" y="189">11</text>
+  <path class="thin" d="M92 200v6h77v-6 M183 200v6h80v-6"/>
+  <text class="small" x="148" y="235">Path order</text>
+  <text class="small" x="336" y="184">Label</text>
+  <text class="small" x="428" y="184">First edge</text>
+  <text class="small" x="550" y="184">Gap</text>
+  <text class="small" x="688" y="184">Second edge</text>
+  <text class="small" x="819" y="184">Net step in gap</text>
+  <text class="label accent" x="336" y="210">12</text>
+  <text class="label" x="428" y="210">7 → 5</text>
+  <text class="label" x="550" y="210">5 → 1 → 4</text>
+  <text class="label" x="688" y="210">4 → 8</text>
+  <text class="label" x="819" y="210">−1</text>
+  <text class="label accent" x="336" y="236">11</text>
+  <text class="label" x="428" y="236">8 → 3</text>
+  <text class="label" x="550" y="236">3 → 2</text>
+  <text class="label" x="688" y="236">2 → 9</text>
+  <text class="label" x="819" y="236">−1</text>
+</svg>

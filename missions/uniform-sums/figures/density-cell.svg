@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="282" viewBox="0 0 900 282" role="img" aria-labelledby="title description">
+  <title id="title">Packing a cell at the upper density bound</title>
+  <desc id="description">On a cell of width one, a density of 1.5 on the first half and 0.5 on the second half is replaced by density two on the right half. The two distributions have the same mass. The integral of the packed cumulative distribution above its initial value is a triangle of area z squared with z equal to one half.</desc>
+  <style>
+    text { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; font-size: 17px; fill: #202128; text-anchor: middle }
+    .paper { fill: #fff }
+    .head { font-size: 19px; font-weight: 600; text-anchor: start }
+    .small { font-size: 16px; fill: #525660 }
+    .axis { fill: none; stroke: #202128; stroke-width: 1.35 }
+    .guide { fill: none; stroke: #878b96; stroke-width: 1; stroke-dasharray: 4 5 }
+    .before { fill: none; stroke: #202128; stroke-width: 2.4 }
+    .after { fill: none; stroke: #861454; stroke-width: 2.6 }
+    .shade { fill: #861454; fill-opacity: .16 }
+    .key { font-size: 17px; font-weight: 600; fill: #861454 }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #0d1117 }
+      text { fill: #f0f1f5 }
+      .small { fill: #c2c4cd }
+      .before,.axis { stroke: #f0f1f5 }
+      .after { stroke: #f198c2 }
+      .key,.shade { fill: #f198c2 }
+    }
+  </style>
+  <rect class="paper" width="900" height="282"/>
+  <text class="head" x="13" y="24">a   Density in a single cell</text>
+  <text class="head" x="474" y="24">b   Mass accumulated since a</text>
+  <path class="axis" d="M13 38H427 M474 38H888"/>
+  <g transform="translate(52,0)">
+    <rect class="shade" x="178" y="66" width="178" height="144"/>
+    <path class="axis" d="M0 54V210H362 M-6 210H0 M-6 138H0 M-6 66H0 M0 210V216 M178 210V216 M356 210V216"/>
+    <path class="guide" d="M0 66H178 M356 66V210"/>
+    <path class="before" d="M0 102H178 M178 174H356"/>
+    <path class="after" d="M0 210H178V66H356"/>
+    <text x="-20" y="216">0</text>
+    <text x="-20" y="144">1</text>
+    <text x="-20" y="72">2</text>
+    <text x="0" y="237">a</text>
+    <text x="178" y="237">b − z</text>
+    <text x="356" y="237">b</text>
+    <path class="before" d="M18 264H51"/>
+    <text x="98" y="270">Original</text>
+    <path class="after" d="M188 264H221"/>
+    <text x="273" y="270">Packed</text>
+  </g>
+  <g transform="translate(514,0)">
+    <path class="shade" d="M178 210L356 66V210Z"/>
+    <path class="guide" d="M0 66H356V210 M178 102V210"/>
+    <path class="axis" d="M0 54V210H362 M-6 210H0 M-6 66H0 M0 210V216 M178 210V216 M356 210V216"/>
+    <path class="before" d="M0 210L178 102L356 66"/>
+    <path class="after" d="M0 210H178L356 66"/>
+    <text x="-20" y="216">0</text>
+    <text x="-23" y="72">2z</text>
+    <text x="302" y="183" class="key">z²</text>
+    <text x="0" y="237">a</text>
+    <text x="178" y="237">b − z</text>
+    <text x="356" y="237">b</text>
+    <text x="178" y="270" class="small">Both curves end at the same mass.</text>
+  </g>
+</svg>

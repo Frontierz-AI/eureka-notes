@@ -1,0 +1,47 @@
+name: Propose a research mission
+description: Suggest an open question, a transferable method, or a correspondence between them.
+title: "[Mission] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For restricted data, cite the source and specify the conditions of access.
+  - type: dropdown
+    id: starting-point
+    attributes:
+      label: Starting point
+      options:
+        - An open question
+        - A method in search of a new application
+        - A proposed correspondence
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Research question or method
+      description: Give the precise statement, source, version, and best existing result you know.
+    validations:
+      required: true
+  - type: textarea
+    id: significance
+    attributes:
+      label: Scientific significance
+      description: What result would the proposed study establish or improve?
+    validations:
+      required: true
+  - type: textarea
+    id: correspondence
+    attributes:
+      label: Proposed transfer
+      description: Identify shared structure, a change of representation, or a hypothesis that may fail. Indicate where collaborators could help.
+  - type: textarea
+    id: test
+    attributes:
+      label: First test
+      description: Which counterexample, bound, measurement, or comparison would distinguish the proposal from an existing explanation?
+  - type: textarea
+    id: collaboration
+    attributes:
+      label: Collaboration
+      description: Describe your intended contribution, expertise needed, data access conditions, and likely computing requirements.
