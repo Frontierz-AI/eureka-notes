@@ -4,6 +4,8 @@
 
 ## Preprints
 
+Pau Garcia-Milà. [*A sharp density bound for sums of uniforms*](https://doi.org/10.5281/zenodo.25242927). Zenodo, version 1.0, 15 December 2026. The [preprint](https://zenodo.org/records/25242927/files/Uniform-sums.pdf) answers [Problem 5.1 of Chaudhary and Khandelwal](https://arxiv.org/pdf/2610.24197v2#page=20). The [supplement](https://zenodo.org/records/25242927/files/Uniform-sums-checks.zip) formalizes the equivalence and the sharpness of the density bound in Lean. The adversarial reading covered the written proof of Theorem 1. We welcome references to earlier solutions.
+
 Pau Garcia-Milà. [*Averaged differences of random sets*](https://doi.org/10.5281/zenodo.25236271). Zenodo, version 1.0, 15 December 2026. The [proof](https://zenodo.org/records/25236271/files/Averaged-differences.pdf) answers [Moenius’s Conjecture 6.1](https://doi.org/10.5281/zenodo.25231692). The [supplement](https://zenodo.org/records/25236271/files/Averaged-differences.zip) includes finite checks of the correlations, rounding law and expected pair counts. The argument has been reviewed internally.
 
 Pau Garcia-Milà. [*Five marks and one missing distance*](https://doi.org/10.5281/zenodo.25168208). Zenodo, version 1.0, 13 December 2026. The [preprint](../papers/five-marks/Five-marks-and-one-missing-distance.pdf) and [supplement](../papers/five-marks/Five-marks-data.zip) give the constructions and a verifier for the 27 tables.
@@ -18,7 +20,6 @@ Erich Friedman’s [Packing Center](https://erich-friedman.github.io/packing/) l
 
 | Study | Scope of verification | Further review |
 | --- | --- | --- |
-| [Sums of two dependent uniforms](../missions/uniform-sums/README.md) | Lean verifies the equivalence and the existence of a coupling. The adversarial reading covered the written proof. | We welcome references to earlier solutions of Problem 5.1. |
 | [Permutation X-rays](../missions/permutation-x-rays/README.md) | Lean verifies the sharp bound and its attainment. Direct enumeration through order 12 agrees with the reduced counts. | The classification at equality has a separate written proof and awaits external review. |
 
 Two implementations of the same reductions give identical counts of permutation X-rays through order 21. [OEIS A289971](https://oeis.org/A289971) gives the totals through order 19.

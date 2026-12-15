@@ -4,6 +4,12 @@ Please cite the version of the study you used. For a working paper, include the 
 
 ## Preprints
 
+[**A sharp density bound for sums of uniforms**](https://zenodo.org/records/25242927/files/Uniform-sums.pdf)
+
+Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25242927](https://doi.org/10.5281/zenodo.25242927) · [Lean and checks](https://zenodo.org/records/25242927/files/Uniform-sums-checks.zip) · [Proof](../missions/uniform-sums/proof.md)
+
+For a law with density bounded by two, domination in convex order by the uniform law on $[0,2]$ is necessary and sufficient for representation as a sum of two standard uniform variables.
+
 [**Averaged differences of random sets**](https://zenodo.org/records/25236271/files/Averaged-differences.pdf)
 
 Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25236271](https://doi.org/10.5281/zenodo.25236271) · [Source and checks](https://zenodo.org/records/25236271/files/Averaged-differences.zip)
@@ -17,12 +23,6 @@ Pau Garcia-Milà · 13 December 2026 · [DOI 10.5281/zenodo.25168208](https://do
 Two five-mark difference triangle sets with 23 rows have minimum scope 231. The set omitting distance 228 also has minimum total length. A perfect 24-row set gives the limiting encoding-memory ratio $2175/2651$ by Orden’s recurrence.
 
 ## Working papers
-
-[**A sharp density bound for sums of uniforms**](uniform-sums/Uniform-sums.pdf)
-
-Pau Garcia-Milà · [Written proof](../missions/uniform-sums/proof.md) · [Formal statement](../missions/uniform-sums/lean/Problem51.lean)
-
-For a law with density bounded by two, domination in convex order by the uniform law on $[0,2]$ is necessary and sufficient for representation as a sum of two standard uniform variables.
 
 [**Positive runs in permutation X-rays**](permutation-x-rays/Permutation-X-rays.pdf)
 

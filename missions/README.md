@@ -5,7 +5,7 @@
 | [Averaged differences of random sets](https://doi.org/10.5281/zenodo.25236271) | How short can the interval be if every positive difference occurs at most once in expectation? | [Proof](https://zenodo.org/records/25236271/files/Averaged-differences.pdf) · [Source and checks](https://zenodo.org/records/25236271/files/Averaged-differences.zip) |
 | [Five-mark difference triangle sets](five-marks/README.md) | Minimum scope and total length | [Coordinates](five-marks/data) · [Verification](five-marks/verify.py) · [Lean](five-marks/lean/README.md) |
 | [Packing and illumination](packing/README.md) | Extremal configurations in a square, disk, or ellipse | [Coordinates and scores](packing/README.md#published-tables) · [Rational certificates](packing/bounds.md) |
-| [Sums of two dependent uniforms](uniform-sums/README.md) | Sufficiency of convex order at density two | [Proof](uniform-sums/proof.md) · [Lean](uniform-sums/lean/Problem51.lean) |
+| [Sums of two dependent uniforms](uniform-sums/README.md) | Sufficiency of convex order at density two | [Preprint](https://doi.org/10.5281/zenodo.25242927) · [Proof](uniform-sums/proof.md) · [Lean](uniform-sums/lean/Problem51.lean) |
 | [Permutation X-rays](permutation-x-rays/README.md) | Longest positive run under unique reconstruction | [Bound](permutation-x-rays/bound.md) · [Equality](permutation-x-rays/equality.md) · [Counts](permutation-x-rays/checks.md) |
 
 ## Verification

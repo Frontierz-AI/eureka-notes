@@ -1,6 +1,6 @@
 # Sums of two dependent uniform random variables
 
-[Manuscript](../../papers/uniform-sums/Uniform-sums.pdf) · [Written proof](proof.md) · [Formal statement](lean/Problem51.lean) · [Lean proof](lean/UniformSums.lean)
+[Preprint](https://doi.org/10.5281/zenodo.25242927) · [Supplement](https://zenodo.org/records/25242927/files/Uniform-sums-checks.zip) · [Written proof](proof.md) · [Formal statement](lean/Problem51.lean) · [Lean proof](lean/UniformSums.lean)
 
 In [Problem 5.1](https://arxiv.org/pdf/2610.24197v2#page=20), Chaudhary and Khandelwal ask whether convex order is sufficient for a law with density bounded by two to arise as a sum of two standard uniform random variables.
 
@@ -16,6 +16,8 @@ The sufficiency proof reduces the problem to an inequality on two finite ordered
 Chaudhary and Khandelwal’s [Proposition 5.1](https://arxiv.org/pdf/2610.24197v2#page=17) supplies counterexamples for every larger density bound. The connection with [permutation X-rays](../../docs/METHOD.md#from-discrete-tomography-to-probability) concerns a lattice representation of attainable sums.
 
 ## Verification
+
+The archived supplement includes the proof of sharpness and instructions for replaying all 503 declarations. The instructions below cover the files in this repository.
 
 The theorem `Packing.density_two_iff` in [UniformSums.lean](lean/UniformSums.lean) proves both implications. [Problem51.lean](lean/Problem51.lean) states the sufficiency implication using the expectation of $f(2U)$ as in the original problem.
 

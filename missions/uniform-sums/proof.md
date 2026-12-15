@@ -1,6 +1,6 @@
 # A sharp density bound for sums of uniforms
 
-Pau Garcia-Milà · Eureka Notes · [Manuscript](../../papers/uniform-sums/Uniform-sums.pdf) · [Reproduction](README.md#verification)
+Pau Garcia-Milà · Eureka Notes · [Preprint](https://doi.org/10.5281/zenodo.25242927) · [Reproduction](README.md#verification)
 
 **Abstract.** Chaudhary and Khandelwal asked whether convex order characterizes the laws of sums of two standard uniform random variables when the density of the sum is bounded by two. We prove that it does. The main inequality concerns two finite ordered sets. At a maximizer the multipliers of the active pair constraints define a weighted graph. A bound on its degrees gives the inequality, from which a grid approximation yields a coupling with the prescribed sum law.
 
