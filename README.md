@@ -10,6 +10,7 @@ Studies with archived versions have a DOI in the [paper index](papers/README.md)
 
 | Research problem | Status | Materials |
 | --- | --- | --- |
+| [Dyadic rounding for local edge colourings](https://doi.org/10.5281/zenodo.25244566) | A local list size threshold depending only on the rank bound and the surplus | [Preprint](https://zenodo.org/records/25244566/files/Local-lists.pdf) · [Source and checks](https://zenodo.org/records/25244566/files/Local-lists.zip) |
 | [Averaged differences of random sets](https://doi.org/10.5281/zenodo.25236271) | [Moenius’s Conjecture 6.1](https://doi.org/10.5281/zenodo.25231692) for sets of fixed size with at most one pair per distance in expectation | [Preprint](https://zenodo.org/records/25236271/files/Averaged-differences.pdf) · [Source and checks](https://zenodo.org/records/25236271/files/Averaged-differences.zip) |
 | [Five-mark difference triangle sets](missions/five-marks/README.md) | Minimum scope 231 at 23 rows. [Orden, §8](https://doi.org/10.5281/zenodo.25180008) reports the checks | [Preprint](https://doi.org/10.5281/zenodo.25168208) · [Data](papers/five-marks/Five-marks-data.zip) |
 | [Geometric packing and illumination](missions/packing/README.md) | 12 entries in Erich Friedman’s Packing Center | [Published tables](missions/packing/README.md#published-tables) · [Certificates](missions/packing/bounds.md) |

@@ -4,6 +4,12 @@ Please cite the version of the study you used. For a working paper, include the 
 
 ## Preprints
 
+[**Dyadic rounding for local edge colourings**](https://zenodo.org/records/25244566/files/Local-lists.pdf)
+
+Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25244566](https://doi.org/10.5281/zenodo.25244566) · [Source and checks](https://zenodo.org/records/25244566/files/Local-lists.zip)
+
+For linear hypergraphs of bounded rank, dyadic rounding gives a local list size threshold independent of the maximum degree. In the weighted correspondence setting, positive weights may be arbitrarily small.
+
 [**A sharp density bound for sums of uniforms**](https://zenodo.org/records/25242927/files/Uniform-sums.pdf)
 
 Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25242927](https://doi.org/10.5281/zenodo.25242927) · [Lean and checks](https://zenodo.org/records/25242927/files/Uniform-sums-checks.zip) · [Proof](../missions/uniform-sums/proof.md)

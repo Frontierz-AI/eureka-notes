@@ -2,6 +2,7 @@
 
 | Study | Question | Reproducible material |
 | --- | --- | --- |
+| [Dyadic rounding for local edge colourings](https://doi.org/10.5281/zenodo.25244566) | Can the local list size threshold be independent of the maximum degree? | [Preprint](https://zenodo.org/records/25244566/files/Local-lists.pdf) · [Source and checks](https://zenodo.org/records/25244566/files/Local-lists.zip) |
 | [Averaged differences of random sets](https://doi.org/10.5281/zenodo.25236271) | How short can the interval be if every positive difference occurs at most once in expectation? | [Proof](https://zenodo.org/records/25236271/files/Averaged-differences.pdf) · [Source and checks](https://zenodo.org/records/25236271/files/Averaged-differences.zip) |
 | [Five-mark difference triangle sets](five-marks/README.md) | Minimum scope and total length | [Coordinates](five-marks/data) · [Verification](five-marks/verify.py) · [Lean](five-marks/lean/README.md) |
 | [Packing and illumination](packing/README.md) | Extremal configurations in a square, disk, or ellipse | [Coordinates and scores](packing/README.md#published-tables) · [Rational certificates](packing/bounds.md) |
@@ -10,7 +11,7 @@
 
 ## Verification
 
-The offline suite uses the Python standard library (3.10 or later). For the averaged differences study, run `python3 -B check.py` in the extracted [Zenodo supplement](https://zenodo.org/records/25236271/files/Averaged-differences.zip) and compare the output with `checked.txt`. From the repository root, run the other four checks together with
+The offline suite uses the Python standard library (3.10 or later). For [local edge colourings](https://zenodo.org/records/25244566/files/Local-lists.zip) and [averaged differences](https://zenodo.org/records/25236271/files/Averaged-differences.zip), run `python3 -B check.py` inside the extracted folder for each study. Compare the output with `check.log` and `checked.txt`, respectively. From the repository root, run the other four checks together with
 
 ~~~sh
 python3 -B missions/check.py
