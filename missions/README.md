@@ -2,6 +2,7 @@
 
 | Study | Question | Reproducible material |
 | --- | --- | --- |
+| [Optimal (7,5) and (8,5) difference triangle sets](https://doi.org/10.5281/zenodo.25249402) | How short can the longest ruler be if each has six marks and no distance occurs twice across the family? | [Preprint](https://zenodo.org/records/25249402/files/Six-mark-rulers.pdf) · [Source and checks](https://zenodo.org/records/25249402/files/Six-mark-rulers.zip) |
 | [Dyadic rounding for local edge colourings](https://doi.org/10.5281/zenodo.25244566) | Can the local list size threshold be independent of the maximum degree? | [Preprint](https://zenodo.org/records/25244566/files/Local-lists.pdf) · [Source and checks](https://zenodo.org/records/25244566/files/Local-lists.zip) |
 | [Averaged differences of random sets](https://doi.org/10.5281/zenodo.25236271) | How short can the interval be if every positive difference occurs at most once in expectation? | [Proof](https://zenodo.org/records/25236271/files/Averaged-differences.pdf) · [Source and checks](https://zenodo.org/records/25236271/files/Averaged-differences.zip) |
 | [Five-mark difference triangle sets](five-marks/README.md) | Minimum scope and total length | [Coordinates](five-marks/data) · [Verification](five-marks/verify.py) · [Lean](five-marks/lean/README.md) |
@@ -10,6 +11,8 @@
 | [Permutation X-rays](permutation-x-rays/README.md) | Longest positive run under unique reconstruction | [Bound](permutation-x-rays/bound.md) · [Equality](permutation-x-rays/equality.md) · [Counts](permutation-x-rays/checks.md) |
 
 ## Verification
+
+For the [six-mark rulers](https://zenodo.org/records/25249402/files/Six-mark-rulers.zip), run `python3 -B check.py` and `python3 -B audit.py` in the extracted folder. Compare their outputs with `checked.txt` and `audit.log`, respectively.
 
 The offline suite uses the Python standard library (3.10 or later). For [local edge colourings](https://zenodo.org/records/25244566/files/Local-lists.zip) and [averaged differences](https://zenodo.org/records/25236271/files/Averaged-differences.zip), run `python3 -B check.py` inside the extracted folder for each study. Compare the output with `check.log` and `checked.txt`, respectively. From the repository root, run the other four checks together with
 

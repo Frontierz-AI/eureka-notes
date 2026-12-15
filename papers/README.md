@@ -4,6 +4,12 @@ Please cite the version of the study you used. For a working paper, include the 
 
 ## Preprints
 
+[**Optimal (7,5) and (8,5) difference triangle sets**](https://zenodo.org/records/25249402/files/Six-mark-rulers.pdf)
+
+Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25249402](https://doi.org/10.5281/zenodo.25249402) · [Source and checks](https://zenodo.org/records/25249402/files/Six-mark-rulers.zip)
+
+Seven rulers with six integer marks each give 105 distinct positive differences up to 109. Eight rulers give 120 distinct differences up to 124. Both scopes are optimal. For nine rulers the minimum scope lies between 139 and 143.
+
 [**Dyadic rounding for local edge colourings**](https://zenodo.org/records/25244566/files/Local-lists.pdf)
 
 Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25244566](https://doi.org/10.5281/zenodo.25244566) · [Source and checks](https://zenodo.org/records/25244566/files/Local-lists.zip)
