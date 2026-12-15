@@ -2,7 +2,13 @@
 
 Please cite the version of the study you used. For a working paper, include the author, title and a link to the specific Git revision. For archived material, the DOI identifies the version containing the paper and its supporting files.
 
-## Preprint
+## Preprints
+
+[**Averaged differences of random sets**](https://zenodo.org/records/25236271/files/Averaged-differences.pdf)
+
+Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25236271](https://doi.org/10.5281/zenodo.25236271) · [Source and checks](https://zenodo.org/records/25236271/files/Averaged-differences.zip)
+
+For every $t \geq 32768$ we construct a random set of exactly $t$ integers. The expected number of pairs at each positive distance is at most one, and the span is less than $t^2 - (4\sqrt{2}/3)t^{3/2} + (86/9)t$. Individual samples may have repeated differences.
 
 [**Five marks and one missing distance**](five-marks/Five-marks-and-one-missing-distance.pdf)
 

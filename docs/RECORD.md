@@ -2,7 +2,9 @@
 
 [Manuscripts](../papers/README.md) · [Missions](../README.md#missions) · [Corrections](CONTRIBUTING.md#replications-and-corrections)
 
-## Preprint
+## Preprints
+
+Pau Garcia-Milà. [*Averaged differences of random sets*](https://doi.org/10.5281/zenodo.25236271). Zenodo, version 1.0, 15 December 2026. The [proof](https://zenodo.org/records/25236271/files/Averaged-differences.pdf) answers [Moenius’s Conjecture 6.1](https://doi.org/10.5281/zenodo.25231692). The [supplement](https://zenodo.org/records/25236271/files/Averaged-differences.zip) includes finite checks of the correlations, rounding law and expected pair counts. The argument has been reviewed internally.
 
 Pau Garcia-Milà. [*Five marks and one missing distance*](https://doi.org/10.5281/zenodo.25168208). Zenodo, version 1.0, 13 December 2026. The [preprint](../papers/five-marks/Five-marks-and-one-missing-distance.pdf) and [supplement](../papers/five-marks/Five-marks-data.zip) give the constructions and a verifier for the 27 tables.
 
