@@ -10,6 +10,7 @@ Studies with archived versions have a DOI in the [paper index](papers/README.md)
 
 | Research problem | Status | Materials |
 | --- | --- | --- |
+| [Two bounds for the n-queens problem](https://doi.org/10.5281/zenodo.25250955) | Both inequalities in Carter and Weakley’s Conjecture 1 fail at order 1,000 | [Preprint](https://zenodo.org/records/25250955/files/Two-inequalities.pdf) · [Lean and arithmetic check](https://zenodo.org/records/25250955/files/Two-inequalities.zip) |
 | [Optimal (7,5) and (8,5) difference triangle sets](https://doi.org/10.5281/zenodo.25249402) | With six marks per ruler, the minimum scope is 109 for seven rulers and 124 for eight | [Preprint](https://zenodo.org/records/25249402/files/Six-mark-rulers.pdf) · [Source and checks](https://zenodo.org/records/25249402/files/Six-mark-rulers.zip) |
 | [Dyadic rounding for local edge colourings](https://doi.org/10.5281/zenodo.25244566) | A local list size threshold depending only on the rank bound and the surplus | [Preprint](https://zenodo.org/records/25244566/files/Local-lists.pdf) · [Source and checks](https://zenodo.org/records/25244566/files/Local-lists.zip) |
 | [Averaged differences of random sets](https://doi.org/10.5281/zenodo.25236271) | [Moenius’s Conjecture 6.1](https://doi.org/10.5281/zenodo.25231692) for sets of fixed size with at most one pair per distance in expectation | [Preprint](https://zenodo.org/records/25236271/files/Averaged-differences.pdf) · [Source and checks](https://zenodo.org/records/25236271/files/Averaged-differences.zip) |

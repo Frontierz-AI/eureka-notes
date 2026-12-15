@@ -4,6 +4,12 @@ Please cite the version of the study you used. For a working paper, include the 
 
 ## Preprints
 
+[**Two bounds for the n-queens problem**](https://zenodo.org/records/25250955/files/Two-inequalities.pdf)
+
+Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25250955](https://doi.org/10.5281/zenodo.25250955) · [Lean and arithmetic check](https://zenodo.org/records/25250955/files/Two-inequalities.zip)
+
+Every placement of 1,000 nonattacking queens on a 1,000 × 1,000 board uses an absolute diagonal number of at least 634 and one of at most 125. The two numbers may come from different queens. Both inequalities in Carter and Weakley’s Conjecture 1 fail at this order and at every sufficiently large order.
+
 [**Optimal (7,5) and (8,5) difference triangle sets**](https://zenodo.org/records/25249402/files/Six-mark-rulers.pdf)
 
 Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25249402](https://doi.org/10.5281/zenodo.25249402) · [Source and checks](https://zenodo.org/records/25249402/files/Six-mark-rulers.zip)
