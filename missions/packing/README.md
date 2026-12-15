@@ -1,8 +1,10 @@
 # Geometric packing and illumination
 
-Erich Friedman’s [Packing Center](https://erich-friedman.github.io/packing/) lists twelve configurations by Pau Garcia-Milà. For 43 and 49 consecutive dominoes, an area bound and an integrality argument establish the minimum side length.
+Erich Friedman’s [Packing Center](https://erich-friedman.github.io/packing/) lists twelve configurations by Pau Garcia-Milà. The [seven additional packings](#seven-smaller-squares) below each save one unit of side length compared with the table consulted on 15 December 2026.
 
 ## Published tables
+
+The table below records the entries as of 15 December 2026. The original 50-piece coordinates give side 295.
 
 | Friedman’s table | Cases | Listed values | Sent to Erich Friedman |
 | --- | --- | --- | --- |
@@ -20,11 +22,11 @@ For each integer $k$ from 1 through $n$, place a rectangle of dimensions $k \tim
 | 43 | 235 | [235](dominoes/43.txt) | 0 |
 | 46 | 259 | [260](dominoes/46.txt) | 1 |
 | 49 | 285 | [285](dominoes/49.txt) | 0 |
-| 50 | 294 | [295](dominoes/50.txt) | 1 |
+| 50 | 294 | [294](dominoes/50-294.txt) | 0 |
 
 ![Axis-parallel packing of rectangles of sizes 1 × 2 through 49 × 98 in a square of side 285](figures/packing.svg)
 
-### Optimality for 43 and 49 pieces
+### Why the area bound rounds up
 
 A CP-SAT search improved a layout of side 286 by moving a subset of rectangles to accommodate a missing piece. The [resulting coordinates](dominoes/49.txt) establish feasibility at side 285.
 
@@ -36,7 +38,27 @@ $$
 
 Vertical separations and boundary constraints are preserved in the same way. Each pair retains a separating axis. Consequently, any packing of side $s$ yields one of side $\lfloor s\rfloor$. The area inequality now excludes every side below 285. The same argument gives the minimum of 235 for 43 rectangles.
 
-For 46 and 50 rectangles, the unresolved cases are sides 259 and 294, respectively.
+### Seven smaller squares
+
+Pau Garcia-Milà · Eureka Notes · December 2026
+
+For 50 pieces the total area is 85,850. A square of side 293 has area 85,849. The [coordinates for side 294](dominoes/50-294.txt) therefore attain the minimum. The same rounding argument proves optimality in the six other cases below, under the axis-parallel convention.
+
+The previous constructions and side lengths come from [Erich Friedman’s table](https://erich-friedman.github.io/packing/condominsqu/) as consulted on 15 December 2026. The last column gives the number of cells by which the pieces exceed the area of a square one unit smaller than the new side.
+
+| Pieces | Previous construction | Previous side | New side | Area | Excess |
+| ---: | --- | ---: | ---: | ---: | ---: |
+| 35 | Matthew Sun | 174 | [173](dominoes/35.txt) | 29,820 | 236 |
+| 39 | Rowan Jones | 204 | [203](dominoes/39.txt) | 41,080 | 276 |
+| 44 | Yanis Gomes | 244 | [243](dominoes/44.txt) | 58,740 | 176 |
+| 45 | Yanis Gomes | 252 | [251](dominoes/45.txt) | 62,790 | 290 |
+| 47 | Yanis Gomes | 269 | [268](dominoes/47.txt) | 71,440 | 151 |
+| 48 | Yanis Gomes | 277 | [276](dominoes/48.txt) | 76,048 | 423 |
+| 50 | Pau Garcia-Milà | 295 | [294](dominoes/50-294.txt) | 85,850 | 1 |
+
+Each coordinate file begins with the side length. Each remaining row gives the index, the two lower-left coordinates, the width and the height of one piece. The origin is at the lower left. OpenAI’s GPT-6.3 Astra was used to develop the packing searches and verification programs. The [coordinate check](verify.py) tests the dimensions, containment and pairwise separation directly.
+
+For 46 pieces, the construction above gives side 260. Whether side 259 is possible remains open here.
 
 ## Other objectives
 

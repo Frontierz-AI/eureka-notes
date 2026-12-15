@@ -1,4 +1,4 @@
-"""Check the submitted coordinates using integers and rational numbers."""
+"""Check the coordinates using integers and rational numbers."""
 from fractions import Fraction
 from itertools import combinations
 from math import isqrt, lcm
@@ -17,7 +17,7 @@ def read(name, convert=Fraction):
     return [tuple(map(convert, row.split())) for row in lines if row.strip()]
 
 
-def dominoes(name, n, expected):
+def dominoes(name, n, expected, *, optimal):
     (side,), *pieces = read("dominoes/" + name, int)
     require(side == expected, "square side")
     require(sorted(p[0] for p in pieces) == list(range(1, n + 1)), "piece numbers")
@@ -27,6 +27,8 @@ def dominoes(name, n, expected):
     for (i, x, y, w, h), (j, a, b, u, v) in combinations(pieces, 2):
         require(x+w <= a or a+u <= x or y+h <= b or b+v <= y, f"overlap {i}, {j}")
     area = sum(2 * k * k for k in range(1, n + 1))
+    if optimal:
+        require((side-1)**2 < area, "area does not prove optimality")
     print(f"{n} dominoes: side {side}, area bound {isqrt(area-1)+1}")
 
 
@@ -119,8 +121,11 @@ def lights(n, target):
 
 
 if __name__ == "__main__":
-    for n, side in [(43, 235), (46, 260), (49, 285), (50, 295)]:
-        dominoes(str(n), n, side)
+    for n, side in [(35, 173), (39, 203), (43, 235), (44, 243), (45, 251), (47, 268), (48, 276), (49, 285)]:
+        dominoes(str(n), n, side, optimal=True)
+    dominoes("50-294", 50, 294, optimal=True)
+    dominoes("46", 46, 260, optimal=False)
+    dominoes("50", 50, 295, optimal=False)
     for n, score in [(41, "13.19165966"), (44, "13.63151447"), (49, "14.32625786")]:
         neighbors(n, score)
     for n, score in [(44, "6.13056055"), (45, "6.19709690")]:
