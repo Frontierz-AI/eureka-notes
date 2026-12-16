@@ -20,7 +20,7 @@ In [version 9 of his preprint](https://doi.org/10.5281/zenodo.25180008), dated 1
 
 ## Published tables
 
-Erich Friedman’s [Packing Center](https://erich-friedman.github.io/packing/) lists twelve [configurations](../missions/packing/README.md#published-tables) by Pau Garcia-Milà. The [49-piece packing](../missions/packing/dominoes/49.txt) reduces the side of the square from 286 to 285.
+Erich Friedman’s [Packing Center](https://erich-friedman.github.io/packing/) lists eighteen [configurations](../missions/packing/README.md#published-tables) by Pau Garcia-Milà as of 16 December 2026. The [seven packings](../missions/packing/README.md#seven-smaller-squares) sent on 15 December added six entries and improved the [50-piece packing](../missions/packing/dominoes/50-294.txt) from side 295 to 294.
 
 ## Working papers
 

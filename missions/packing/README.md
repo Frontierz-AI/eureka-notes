@@ -1,15 +1,16 @@
 # Geometric packing and illumination
 
-Erich Friedman’s [Packing Center](https://erich-friedman.github.io/packing/) lists twelve configurations by Pau Garcia-Milà. The [seven additional packings](#seven-smaller-squares) below each save one unit of side length compared with the table consulted on 15 December 2026.
+Erich Friedman’s [Packing Center](https://erich-friedman.github.io/packing/) lists eighteen configurations by Pau Garcia-Milà. The [seven packings](#seven-smaller-squares) sent on 15 December 2026 added six entries and reduced the side length for 50 pieces from 295 to 294.
 
 ## Published tables
 
-The table below records the entries as of 15 December 2026. The original 50-piece coordinates give side 295.
+The table below records the entries as of 16 December 2026. The [earlier coordinates for 50 pieces](dominoes/50.txt) give side 295.
 
 | Friedman’s table | Cases | Listed values | Sent to Erich Friedman |
 | --- | --- | --- | --- |
 | [Nearest-neighbor distances in a disk](https://erich-friedman.github.io/packing/maxcir/) | [41](points/41.txt), [44](points/44.txt), [49](points/49.txt) | 13.19165+, 13.63151+, 14.32625+ | 8 Dec 2026 |
-| [Consecutive dominoes](https://erich-friedman.github.io/packing/condominsqu/) | [43](dominoes/43.txt), [46](dominoes/46.txt), [49](dominoes/49.txt), [50](dominoes/50.txt) | 235, 260, 285, 295 | 9 and 12 Dec 2026 |
+| [Consecutive dominoes](https://erich-friedman.github.io/packing/condominsqu/) | [43](dominoes/43.txt), [46](dominoes/46.txt), [49](dominoes/49.txt) | 235, 260, 285 | 9 and 12 Dec 2026 |
+| [Consecutive dominoes](https://erich-friedman.github.io/packing/condominsqu/) | [35](dominoes/35.txt), [39](dominoes/39.txt), [44](dominoes/44.txt), [45](dominoes/45.txt), [47](dominoes/47.txt), [48](dominoes/48.txt), [50](dominoes/50-294.txt) | 173, 203, 243, 251, 268, 276, 294 | 15 Dec 2026 |
 | [Minimum light intensity in a disk](https://erich-friedman.github.io/packing/lightcir/) | [30](lights/30.txt), [35](lights/35.txt), [38](lights/38.txt) | 95.423+, 116.610+, 130.051+ | 9 Dec 2026 |
 | [Sum of circle radii in an ellipse](https://erich-friedman.github.io/packing/cirRell/) | [44](ellipses/44.txt), [45](ellipses/45.txt) | 6.13056+, 6.19709+ | 9 Dec 2026 |
 
