@@ -4,6 +4,12 @@ Please cite the version of the study you used. For a working paper, include the 
 
 ## Preprints
 
+[**Slim three-way transportation polytopes with binary line sums**](https://zenodo.org/records/25432892/files/Slim.pdf)
+
+Pau Garcia-Milà · 20 December 2026 · [DOI 10.5281/zenodo.25432892](https://doi.org/10.5281/zenodo.25432892) · [Source and checks](https://zenodo.org/records/25432892/files/Slim.zip)
+
+Every rational polytope is rationally affinely isomorphic to the full set of nonnegative three-layer tables with suitable prescribed line sums of zero or one. Each line contains at most three admissible cells. The construction answers two questions in [Section 7 of Yu’s preprint](https://optimization-online.org/wp-content/uploads/2026/10/local_threshold_preprint.pdf#page=22).
+
 [**Two bounds for the n-queens problem**](https://zenodo.org/records/25250955/files/Two-inequalities.pdf)
 
 Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25250955](https://doi.org/10.5281/zenodo.25250955) · [Lean and arithmetic check](https://zenodo.org/records/25250955/files/Two-inequalities.zip)

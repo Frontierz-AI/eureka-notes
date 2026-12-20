@@ -2,6 +2,7 @@
 
 | Study | Question | Reproducible material |
 | --- | --- | --- |
+| [Slim three-way transportation polytopes with binary line sums](https://doi.org/10.5281/zenodo.25432892) | Can every rational polytope be represented by a three-layer table with binary line sums? | [Preprint](https://zenodo.org/records/25432892/files/Slim.pdf) · [Source and checks](https://zenodo.org/records/25432892/files/Slim.zip) |
 | [Two bounds for the n-queens problem](https://doi.org/10.5281/zenodo.25250955) | Are the bounds on the outer radius and the central gap each within one of the corresponding optimum? | [Preprint](https://zenodo.org/records/25250955/files/Two-inequalities.pdf) · [Lean and arithmetic check](https://zenodo.org/records/25250955/files/Two-inequalities.zip) |
 | [Optimal (7,5) and (8,5) difference triangle sets](https://doi.org/10.5281/zenodo.25249402) | How short can the longest ruler be if each has six marks and no distance occurs twice across the family? | [Preprint](https://zenodo.org/records/25249402/files/Six-mark-rulers.pdf) · [Source and checks](https://zenodo.org/records/25249402/files/Six-mark-rulers.zip) |
 | [Dyadic rounding for local edge colourings](https://doi.org/10.5281/zenodo.25244566) | Can the local list size threshold be independent of the maximum degree? | [Preprint](https://zenodo.org/records/25244566/files/Local-lists.pdf) · [Source and checks](https://zenodo.org/records/25244566/files/Local-lists.zip) |
@@ -12,6 +13,8 @@
 | [Permutation X-rays](permutation-x-rays/README.md) | Longest positive run under unique reconstruction | [Bound](permutation-x-rays/bound.md) · [Equality](permutation-x-rays/equality.md) · [Counts](permutation-x-rays/checks.md) |
 
 ## Verification
+
+In the extracted [three-layer supplement](https://zenodo.org/records/25432892/files/Slim.zip), run `python3 -BO checks.py` with Python 3.10 or later and compare the output with `checks.txt`. The [instructions](https://zenodo.org/records/25432892/files/Slim.zip) also give examples with denominators 3 and 101.
 
 In the extracted [queens supplement](https://zenodo.org/records/25250955/files/Two-inequalities.zip), run `python3 -B arithmetic.py` and compare the output with `arithmetic.log`. Lean 4.24.0 checks the two finite inequalities with `lean -DwarningAsError=true -s 65536 Thousand.lean`.
 
