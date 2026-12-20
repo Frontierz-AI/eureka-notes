@@ -2,6 +2,7 @@
 
 | Study | Question | Reproducible material |
 | --- | --- | --- |
+| [Minimum support of a fractional tristochastic vertex](https://doi.org/10.5281/zenodo.25445269) | How few positive entries can a tristochastic vertex have if it has a fractional entry? | [Preprint](https://zenodo.org/records/25445269/files/Second-support.pdf) · [Source and checks](https://zenodo.org/records/25445269/files/Second-support.zip) |
 | [Slim three-way transportation polytopes with binary line sums](https://doi.org/10.5281/zenodo.25432892) | Can every rational polytope be represented by a three-layer table with binary line sums? | [Preprint](https://zenodo.org/records/25432892/files/Slim.pdf) · [Source and checks](https://zenodo.org/records/25432892/files/Slim.zip) |
 | [Two bounds for the n-queens problem](https://doi.org/10.5281/zenodo.25250955) | Are the bounds on the outer radius and the central gap each within one of the corresponding optimum? | [Preprint](https://zenodo.org/records/25250955/files/Two-inequalities.pdf) · [Lean and arithmetic check](https://zenodo.org/records/25250955/files/Two-inequalities.zip) |
 | [Optimal (7,5) and (8,5) difference triangle sets](https://doi.org/10.5281/zenodo.25249402) | How short can the longest ruler be if each has six marks and no distance occurs twice across the family? | [Preprint](https://zenodo.org/records/25249402/files/Six-mark-rulers.pdf) · [Source and checks](https://zenodo.org/records/25249402/files/Six-mark-rulers.zip) |
@@ -13,6 +14,8 @@
 | [Permutation X-rays](permutation-x-rays/README.md) | Longest positive run under unique reconstruction | [Bound](permutation-x-rays/bound.md) · [Equality](permutation-x-rays/equality.md) · [Counts](permutation-x-rays/checks.md) |
 
 ## Verification
+
+In the extracted [tristochastic supplement](https://zenodo.org/records/25445269/files/Second-support.zip), run `python3 -B verify.py` with Python 3.10 or later and assertions enabled. The program checks the examples, counts the labeled minimizers at orders three through seven and tests the construction through order 32.
 
 In the extracted [three-layer supplement](https://zenodo.org/records/25432892/files/Slim.zip), run `python3 -BO checks.py` with Python 3.10 or later and compare the output with `checks.txt`. The [instructions](https://zenodo.org/records/25432892/files/Slim.zip) also give examples with denominators 3 and 101.
 

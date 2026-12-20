@@ -4,6 +4,12 @@ Please cite the version of the study you used. For a working paper, include the 
 
 ## Preprints
 
+[**Minimum support of a fractional tristochastic vertex**](https://zenodo.org/records/25445269/files/Second-support.pdf)
+
+Pau Garcia-Milà · 20 December 2026 · [DOI 10.5281/zenodo.25445269](https://doi.org/10.5281/zenodo.25445269) · [Source and checks](https://zenodo.org/records/25445269/files/Second-support.zip)
+
+[Fischer and Swart](https://doi.org/10.1016/0024-3795%2885%2990075-8) asked how few positive entries a vertex of the tristochastic polytope can have if it has a fractional entry. The minima of 17 and 25 for orders three and four were known. The preprint gives 35 for order five and n² + 8 for every order n ≥ 6.
+
 [**Slim three-way transportation polytopes with binary line sums**](https://zenodo.org/records/25432892/files/Slim.pdf)
 
 Pau Garcia-Milà · 20 December 2026 · [DOI 10.5281/zenodo.25432892](https://doi.org/10.5281/zenodo.25432892) · [Source and checks](https://zenodo.org/records/25432892/files/Slim.zip)
