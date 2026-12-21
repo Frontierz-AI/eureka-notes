@@ -4,6 +4,12 @@ Please cite the version of the study you used. For a working paper, include the 
 
 ## Preprints
 
+[**Optimal resolvable Golomb rulers of orders 14 to 19**](https://zenodo.org/records/25484572/files/Resolvable-rulers.pdf)
+
+Pau Garcia-Milà · 21 December 2026 · [DOI 10.5281/zenodo.25484572](https://doi.org/10.5281/zenodo.25484572) · [Source and checks](https://zenodo.org/records/25484572/files/Resolvable-rulers.zip)
+
+[Buratti and Stinson](https://doi.org/10.1007/s10801-020-01001-x) tabulated the shortest resolvable Golomb rulers through order 13. For orders 14 to 19 the minimum lengths are 155, 184, 194, 243, 265 and 318. At each order the shortest ruler is unique up to translation and reflection. At orders 16 and 18 it is the example in their Table 2.
+
 [**Minimum support of a fractional tristochastic vertex**](https://zenodo.org/records/25445269/files/Second-support.pdf)
 
 Pau Garcia-Milà · 20 December 2026 · [DOI 10.5281/zenodo.25445269](https://doi.org/10.5281/zenodo.25445269) · [Source and checks](https://zenodo.org/records/25445269/files/Second-support.zip)

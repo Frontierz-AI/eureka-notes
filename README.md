@@ -10,6 +10,7 @@ Studies with archived versions have a DOI in the [paper index](papers/README.md)
 
 | Research problem | Status | Materials |
 | --- | --- | --- |
+| [Optimal resolvable Golomb rulers of orders 14 to 19](https://doi.org/10.5281/zenodo.25484572) | The minimum lengths are 155, 184, 194, 243, 265 and 318, with one shortest ruler at each order up to translation and reflection | [Preprint](https://zenodo.org/records/25484572/files/Resolvable-rulers.pdf) · [Source and checks](https://zenodo.org/records/25484572/files/Resolvable-rulers.zip) |
 | [Minimum support of a fractional tristochastic vertex](https://doi.org/10.5281/zenodo.25445269) | The minimum is 35 at order five and n² + 8 at every order n ≥ 6 | [Preprint](https://zenodo.org/records/25445269/files/Second-support.pdf) · [Source and checks](https://zenodo.org/records/25445269/files/Second-support.zip) |
 | [Slim three-way transportation polytopes with binary line sums](https://doi.org/10.5281/zenodo.25432892) | Three layers and line sums of zero or one suffice to represent any rational polytope | [Preprint](https://zenodo.org/records/25432892/files/Slim.pdf) · [Source and checks](https://zenodo.org/records/25432892/files/Slim.zip) |
 | [Two bounds for the n-queens problem](https://doi.org/10.5281/zenodo.25250955) | Both inequalities in Carter and Weakley’s Conjecture 1 fail at order 1,000 | [Preprint](https://zenodo.org/records/25250955/files/Two-inequalities.pdf) · [Lean and arithmetic check](https://zenodo.org/records/25250955/files/Two-inequalities.zip) |
