@@ -2,6 +2,7 @@
 
 | Study | Question | Reproducible material |
 | --- | --- | --- |
+| [Perfect systems of differences with blocks of size at least four](https://doi.org/10.5281/zenodo.25488662) | Which initial intervals of positive integers can be partitioned into the differences within blocks of at least four integers? | [Preprint](https://zenodo.org/records/25488662/files/FortyTwo.pdf) · [Source and checks](https://zenodo.org/records/25488662/files/FortyTwo.zip) |
 | [Optimal resolvable Golomb rulers of orders 14 to 19](https://doi.org/10.5281/zenodo.25484572) | How short can a Golomb ruler be if its marks cover every residue modulo the number of marks? | [Preprint](https://zenodo.org/records/25484572/files/Resolvable-rulers.pdf) · [Source and checks](https://zenodo.org/records/25484572/files/Resolvable-rulers.zip) |
 | [Minimum support of a fractional tristochastic vertex](https://doi.org/10.5281/zenodo.25445269) | How few positive entries can a tristochastic vertex have if it has a fractional entry? | [Preprint](https://zenodo.org/records/25445269/files/Second-support.pdf) · [Source and checks](https://zenodo.org/records/25445269/files/Second-support.zip) |
 | [Slim three-way transportation polytopes with binary line sums](https://doi.org/10.5281/zenodo.25432892) | Can every rational polytope be represented by a three-layer table with binary line sums? | [Preprint](https://zenodo.org/records/25432892/files/Slim.pdf) · [Source and checks](https://zenodo.org/records/25432892/files/Slim.zip) |
@@ -15,6 +16,8 @@
 | [Permutation X-rays](permutation-x-rays/README.md) | Longest positive run under unique reconstruction | [Bound](permutation-x-rays/bound.md) · [Equality](permutation-x-rays/equality.md) · [Counts](permutation-x-rays/checks.md) |
 
 ## Verification
+
+In the [supplement](https://zenodo.org/records/25488662/files/FortyTwo.zip), open the `FortyTwo` directory and run `python3 -B descending.py` with Python 3.10 or later. The first 28 lines cover the excluded lengths below 42. Run `python3 -B construir.py 530 --out example-530.txt` to construct 85 blocks of size four and two of size five. Their differences cover 1 to 530 exactly once.
 
 In the [resolvable ruler supplement](https://zenodo.org/records/25484572/files/Resolvable-rulers.zip), open `Resolvable-rulers/supplement` and run `python3 -B check.py` with Python 3.9 or later. This checks the search records and the rulers they contain. Run `python3 -B independent/audit.py --census tables` to check the records for the modular thresholds.
 

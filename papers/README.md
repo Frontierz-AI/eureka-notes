@@ -4,6 +4,12 @@ Please cite the version of the study you used. For a working paper, include the 
 
 ## Preprints
 
+[**Perfect systems of differences with blocks of size at least four**](https://zenodo.org/records/25488662/files/FortyTwo.pdf)
+
+Pau Garcia-Milà · 21 December 2026 · [DOI 10.5281/zenodo.25488662](https://doi.org/10.5281/zenodo.25488662) · [Source and checks](https://zenodo.org/records/25488662/files/FortyTwo.zip)
+
+[Liu, Feng, Wang and Zhang](https://doi.org/10.1016/j.jcta.2026.106199) asked whether every sufficiently long initial interval of positive integers can be partitioned into the differences within blocks of at least four integers. The last impossible length is 41. Exactly 13 smaller lengths admit a partition. Blocks of sizes four, five and six suffice whenever a partition exists.
+
 [**Optimal resolvable Golomb rulers of orders 14 to 19**](https://zenodo.org/records/25484572/files/Resolvable-rulers.pdf)
 
 Pau Garcia-Milà · 21 December 2026 · [DOI 10.5281/zenodo.25484572](https://doi.org/10.5281/zenodo.25484572) · [Source and checks](https://zenodo.org/records/25484572/files/Resolvable-rulers.zip)

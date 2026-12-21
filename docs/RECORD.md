@@ -4,6 +4,8 @@
 
 ## Preprints
 
+Pau Garcia-Milà. [*Perfect systems of differences with blocks of size at least four*](https://doi.org/10.5281/zenodo.25488662). Zenodo, version 1.0, 21 December 2026. The [preprint](https://zenodo.org/records/25488662/files/FortyTwo.pdf) classifies the positive lengths for blocks of size at least four. The [supplement](https://zenodo.org/records/25488662/files/FortyTwo.zip) includes a Lean proof of Theorem 1 and a viewer for the constructions.
+
 Pau Garcia-Milà. [*Optimal resolvable Golomb rulers of orders 14 to 19*](https://doi.org/10.5281/zenodo.25484572). Zenodo, version 1.0, 21 December 2026. The [preprint](https://zenodo.org/records/25484572/files/Resolvable-rulers.pdf) extends Table 1 of [Buratti and Stinson](https://doi.org/10.1007/s10801-020-01001-x) through order 19. At order 18 the shortest ruler works modulo 504 and 540 but fails modulo 522. A longer ruler works at every multiple of 18 from 504 onwards. The [supplement](https://zenodo.org/records/25484572/files/Resolvable-rulers.zip) includes two enumerations and the verification programs.
 
 Pau Garcia-Milà. [*Minimum support of a fractional tristochastic vertex*](https://doi.org/10.5281/zenodo.25445269). Zenodo, version 1.0, 20 December 2026. On [page 198](https://doi.org/10.1016/0024-3795%2885%2990075-8), Fischer and Swart define the minimum over vertices other than permutation arrays. The [preprint](https://zenodo.org/records/25445269/files/Second-support.pdf) counts independent cycles to bound the number of positive entries. The [supplement](https://zenodo.org/records/25445269/files/Second-support.zip) includes the examples and exact counts of labeled minimizers at orders three through seven.
