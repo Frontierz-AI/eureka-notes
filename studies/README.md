@@ -22,12 +22,12 @@ In the [supplement on perfect systems of differences](https://zenodo.org/records
 
 In the [resolvable ruler supplement](https://zenodo.org/records/25484572/files/Resolvable-rulers.zip), open `Resolvable-rulers/supplement` and run `python3 -B check.py` with Python 3.9 or later. This checks the search records and the rulers they contain. Run `python3 -B independent/audit.py --census tables` to check the records for the modular thresholds.
 
-In the extracted [tristochastic supplement](https://zenodo.org/records/25445269/files/Second-support.zip), run `python3 -B verify.py` with Python 3.10 or later and assertions enabled. The program checks the examples, counts the labeled minimizers at orders three through seven and tests the construction through order 32.
+In the extracted [tristochastic supplement](https://zenodo.org/records/25539692/files/Second-support.zip), run `python3 -B verify.py` with Python 3.10 or later and assertions enabled. The program checks the examples, counts the labeled minimizers at orders three through seven and tests the construction through order 32.
 
 In the extracted [three-layer supplement](https://zenodo.org/records/25432892/files/Slim.zip), run `python3 -BO checks.py` with Python 3.10 or later. It stops with an error if a check fails. The 24 rows of `checks.txt` come from `python3 -BO sweep.py i 24` for `i` from 0 to 23. `README.md` in the same archive also gives examples with denominators 3 and 101.
 
 In the extracted [queens supplement](https://zenodo.org/records/25250955/files/Two-inequalities.zip), run `python3 -B arithmetic.py` and compare the output with `arithmetic.log`. Lean 4.24.0 checks the two finite inequalities with `lean -DwarningAsError=true -s 65536 Thousand.lean`.
 
-For the [six-mark rulers](https://zenodo.org/records/25249402/files/Six-mark-rulers.zip), run `python3 -B check.py` and `python3 -B audit.py` in the extracted folder. Compare their outputs with `checked.txt` and `audit.log`, respectively.
+For the [six-mark rulers](https://zenodo.org/records/25544649/files/Six-mark-rulers.zip), run `python3 -B check.py` and `python3 -B audit.py` in the extracted folder. Compare their outputs with `checked.txt` and `audit.log`, respectively.
 
 For [local edge colourings](https://zenodo.org/records/25244566/files/Local-lists.zip), run `python3 -B check.py` in the extracted folder and compare the output with `check.log`. For [averaged differences](https://zenodo.org/records/25236271/files/Averaged-differences.zip), run the same command and compare with `checked.txt`.

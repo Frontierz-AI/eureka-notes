@@ -28,9 +28,9 @@ Pau Garcia-Milà · 21 December 2026 · [DOI 10.5281/zenodo.25484572](https://do
 
 [Buratti and Stinson](https://doi.org/10.1007/s10801-020-01001-x) tabulated the shortest resolvable Golomb rulers through order 13. For orders 14 to 19 the minimum lengths are 155, 184, 194, 243, 265 and 318. At each order the shortest ruler is unique up to translation and reflection. At orders 16 and 18 it is the example in their Table 2.
 
-[**Minimum support of a fractional tristochastic vertex**](https://zenodo.org/records/25445269/files/Second-support.pdf)
+[**Minimum support of a fractional tristochastic vertex**](https://zenodo.org/records/25539692/files/Second-support.pdf)
 
-Pau Garcia-Milà · 20 December 2026 · [DOI 10.5281/zenodo.25445269](https://doi.org/10.5281/zenodo.25445269) · [Source and checks](https://zenodo.org/records/25445269/files/Second-support.zip)
+Pau Garcia-Milà · 20 December 2026, version 1.1 of 22 December 2026 · [DOI 10.5281/zenodo.25539692](https://doi.org/10.5281/zenodo.25539692) · [Source and checks](https://zenodo.org/records/25539692/files/Second-support.zip)
 
 [Fischer and Swart](https://doi.org/10.1016/0024-3795%2885%2990075-8) asked how few positive entries a vertex of the tristochastic polytope can have if it has a fractional entry. The minima of 17 and 25 for orders three and four were known. The preprint gives 35 for order five and n² + 8 for every order n ≥ 6.
 
@@ -46,11 +46,11 @@ Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25250955](https://do
 
 Every placement of 1,000 nonattacking queens on a 1,000 × 1,000 board uses an absolute diagonal number of at least 634 and one of at most 125. The two numbers may come from different queens. Both inequalities in Carter and Weakley’s Conjecture 1 fail at this order and at every sufficiently large order.
 
-[**Optimal (7,5) and (8,5) difference triangle sets**](https://zenodo.org/records/25249402/files/Six-mark-rulers.pdf)
+[**Optimal (7,5) and (8,5) difference triangle sets**](https://zenodo.org/records/25544649/files/Six-mark-rulers.pdf)
 
-Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25249402](https://doi.org/10.5281/zenodo.25249402) · [Source and checks](https://zenodo.org/records/25249402/files/Six-mark-rulers.zip)
+Pau Garcia-Milà · 15 December 2026, version 1.1 of 22 December 2026 · [DOI 10.5281/zenodo.25544649](https://doi.org/10.5281/zenodo.25544649) · [Source and checks](https://zenodo.org/records/25544649/files/Six-mark-rulers.zip)
 
-Seven rulers with six integer marks each give 105 distinct positive differences up to 109. Eight rulers give 120 distinct differences up to 124. Both scopes are optimal. For nine rulers the minimum scope lies between 139 and 143.
+Seven rulers with six integer marks each give 105 distinct positive differences up to 109. Eight rulers give 120 distinct differences up to 124. Both scopes are optimal. For nine rulers the minimum scope is 139 or 140.
 
 [**Dyadic rounding for local edge colourings**](https://zenodo.org/records/25244566/files/Local-lists.pdf)
 
