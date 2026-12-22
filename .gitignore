@@ -7,5 +7,5 @@
 .lake/
 __pycache__/
 *.pyc
-missions/permutation-x-rays/count
-missions/permutation-x-rays/graphs
+studies/permutation-x-rays/count
+studies/permutation-x-rays/graphs

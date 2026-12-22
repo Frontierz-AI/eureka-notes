@@ -68,7 +68,7 @@ For points in the unit disk, we maximize the sum of the nearest-neighbor distanc
 The [verifier](verify.py) reads decimal coordinates as rational numbers. The [certificate derivations](bounds.md) cover containment, perimeter, and the minimum light intensity over the entire disk.
 
 ~~~sh
-python3 -B missions/packing/verify.py
+python3 -B studies/packing/verify.py
 ~~~
 
 The [49-piece entry](dominoes/49.txt) was revised from 286 to 285 on 12 December 2026.

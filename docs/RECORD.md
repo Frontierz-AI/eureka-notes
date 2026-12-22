@@ -24,16 +24,16 @@ Pau Garcia-Milà. [*Averaged differences of random sets*](https://doi.org/10.528
 
 Pau Garcia-Milà. [*Five marks and one missing distance*](https://doi.org/10.5281/zenodo.25168208). Zenodo, version 1.0, 13 December 2026. The [preprint](../papers/five-marks/Five-marks-and-one-missing-distance.pdf) and [supplement](../papers/five-marks/Five-marks-data.zip) give the constructions and a verifier for the 27 tables.
 
-In [version 9 of his preprint](https://doi.org/10.5281/zenodo.25180008), dated 14 December, Tyler Satchel Orden reports the answers to Problems 8.1–8.3 and his checks of the constructions. Section 8 credits the communication of our results on 12 December and Craig Vander Galien’s independent work, published on 13 December before our preprint appeared. See the [comparison of constructions](../missions/five-marks/README.md#independent-constructions).
+In [version 9 of his preprint](https://doi.org/10.5281/zenodo.25180008), dated 14 December, Tyler Satchel Orden reports the answers to Problems 8.1–8.3 and his checks of the constructions. Section 8 credits the communication of our results on 12 December and Craig Vander Galien’s independent work, published on 13 December before our preprint appeared. See the [comparison of constructions](../studies/five-marks/README.md#independent-constructions).
 
 ## Published tables
 
-Erich Friedman’s [Packing Center](https://erich-friedman.github.io/packing/) lists eighteen [configurations](../missions/packing/README.md#published-tables) by Pau Garcia-Milà as of 16 December 2026. The [seven packings](../missions/packing/README.md#seven-smaller-squares) sent on 15 December added six entries and improved the [50-piece packing](../missions/packing/dominoes/50-294.txt) from side 295 to 294.
+Erich Friedman’s [Packing Center](https://erich-friedman.github.io/packing/) lists eighteen [configurations](../studies/packing/README.md#published-tables) by Pau Garcia-Milà as of 16 December 2026. The [seven packings](../studies/packing/README.md#seven-smaller-squares) sent on 15 December added six entries and improved the [50-piece packing](../studies/packing/dominoes/50-294.txt) from side 295 to 294.
 
 ## Working papers
 
 | Study | Scope of verification | Further review |
 | --- | --- | --- |
-| [Permutation X-rays](../missions/permutation-x-rays/README.md) | Lean verifies the sharp bound and its attainment. Direct enumeration without the reductions agrees with the counts through order 12. The public program repeats this check through order ten. | The classification at equality has a separate written proof and awaits external review. |
+| [Permutation X-rays](../studies/permutation-x-rays/README.md) | Lean verifies the sharp bound and its attainment. Direct enumeration without the reductions agrees with the counts through order 12. The public program repeats this check through order ten. | The classification at equality has a separate written proof and awaits external review. |
 
 Two implementations of the same reductions give identical counts of permutation X-rays through order 21. [OEIS A289971](https://oeis.org/A289971) gives the totals through order 19.

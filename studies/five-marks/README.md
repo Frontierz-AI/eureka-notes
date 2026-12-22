@@ -42,7 +42,7 @@ Counting and parity give a lower bound of $10n$ on the scope for even $n$ and $1
 The [verifier](verify.py) checks all 27 tables. Combining the 24-row set with itself gives 11,568 rulers of total length 1,207,709,640. Their differences cover 1 through 115,680 exactly once. The [reference output](results.txt) includes this calculation.
 
 ~~~sh
-python3 -B missions/five-marks/verify.py
+python3 -B studies/five-marks/verify.py
 ~~~
 
 This work is part of Eureka Notes, a public research project on the transfer of methods between problems with shared mathematical structure. Two state-of-the-art language models were used in this study. OpenAI’s GPT-6.3 Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the finite results.

@@ -4,7 +4,7 @@ We welcome proposals for joint work in mathematics, the natural sciences, and as
 
 ## Research proposals
 
-A [research proposal](https://github.com/paugm/eureka-notes/issues/new?template=mission.yml) should identify the question, the principal reference and the best result known to the contributor. For a proposed transfer, it helps to specify the hypothesis that is hardest to verify in the new setting. A special case in which the argument breaks down is often enough to delimit the problem.
+A [research proposal](https://github.com/paugm/eureka-notes/issues/new?template=proposal.yml) should identify the question, the principal reference and the best result known to the contributor. For a proposed transfer, it helps to specify the hypothesis that is hardest to verify in the new setting. A special case in which the argument breaks down is often enough to delimit the problem.
 
 We agree on attribution, access to the evidence and the scope of the collaboration before circulating results. For restricted data, please cite the source and describe the conditions of access in the public proposal.
 

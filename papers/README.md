@@ -48,7 +48,7 @@ For linear hypergraphs of bounded rank, dyadic rounding gives a local list size 
 
 [**A sharp density bound for sums of uniforms**](https://zenodo.org/records/25242927/files/Uniform-sums.pdf)
 
-Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25242927](https://doi.org/10.5281/zenodo.25242927) · [Lean and checks](https://zenodo.org/records/25242927/files/Uniform-sums-checks.zip) · [Proof](../missions/uniform-sums/proof.md)
+Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25242927](https://doi.org/10.5281/zenodo.25242927) · [Lean and checks](https://zenodo.org/records/25242927/files/Uniform-sums-checks.zip) · [Proof](../studies/uniform-sums/proof.md)
 
 For a law with density bounded by two, domination in convex order by the uniform law on $[0,2]$ is necessary and sufficient for representation as a sum of two standard uniform variables.
 
@@ -60,7 +60,7 @@ For every $t \geq 32768$ there is a random set of exactly $t$ integers with span
 
 [**Five marks and one missing distance**](five-marks/Five-marks-and-one-missing-distance.pdf)
 
-Pau Garcia-Milà · 13 December 2026 · [DOI 10.5281/zenodo.25168208](https://doi.org/10.5281/zenodo.25168208) · [Data and verifier](five-marks/Five-marks-data.zip) · [Constructions](../missions/five-marks/README.md)
+Pau Garcia-Milà · 13 December 2026 · [DOI 10.5281/zenodo.25168208](https://doi.org/10.5281/zenodo.25168208) · [Data and verifier](five-marks/Five-marks-data.zip) · [Constructions](../studies/five-marks/README.md)
 
 Two five-mark difference triangle sets with 23 rows have minimum scope 231. The set omitting distance 228 also has minimum total length. A perfect 24-row set gives the limiting encoding-memory ratio $2175/2651$ by Orden’s recurrence.
 
@@ -68,6 +68,6 @@ Two five-mark difference triangle sets with 23 rows have minimum scope 231. The 
 
 [**Positive runs in permutation X-rays**](permutation-x-rays/Permutation-X-rays.pdf)
 
-Pau Garcia-Milà · [Construction](../missions/permutation-x-rays/README.md) · [Enumeration](../missions/permutation-x-rays/checks.md)
+Pau Garcia-Milà · [Construction](../studies/permutation-x-rays/README.md) · [Enumeration](../studies/permutation-x-rays/checks.md)
 
 Bebeacua, Mansour, Postnikov and Severini [conjectured](https://arxiv.org/pdf/math/0506334#page=5) that if a permutation is uniquely determined by its X-ray, then the X-ray has at most two consecutive positive entries. The permutation 649281753 is uniquely determined and has three. At order $n$ the maximum is $\lfloor(n+3)/4\rfloor$, and it is the same if uniqueness is required among all doubly stochastic matrices.
