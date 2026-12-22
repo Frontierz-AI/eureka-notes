@@ -1,11 +1,11 @@
 name: Replication or correction
-description: Report a verification, counterexample, earlier source, or discrepancy in an existing mission.
+description: Report a replication, a counterexample, an earlier source or an error in one of the results.
 title: "[Review] "
 body:
   - type: input
     id: claim
     attributes:
-      label: Mission and claim
+      label: Study and claim
       description: Link to the document, revision, or precise statement under review.
     validations:
       required: true

@@ -20,7 +20,7 @@ $$
 m\left(1+\frac{x^2}{ma^2-r^2}+\frac{y^2}{mb^2-r^2}\right)\le 1.
 $$
 
-Bisection using the sign of the derivative proposes values of $m$. Only the displayed inequality can accept a circle.
+The code proposes values of $m$ by bisection, using the sign of the derivative of the left side with respect to $m$. It accepts a circle only if one of these values satisfies the displayed inequality in exact arithmetic.
 
 For the perimeter $P$, use the [ellipse perimeter series](https://mathworld.wolfram.com/EllipsePerimeter.html) with $h=((a-b)/(a+b))^2$.
 

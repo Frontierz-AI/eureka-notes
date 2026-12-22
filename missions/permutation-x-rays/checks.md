@@ -56,7 +56,7 @@ cmp runs.tsv rows.tsv
 cmp runs.tsv degrees.tsv
 ~~~
 
-The two enumerations produce identical files. The SHA-256 digest of `runs.tsv` is `d97b72e136cab6e2943ba044caddd06ba4707ec56523dab11eb60d74c7637cde`.
+The two enumerations produce identical files. For a quicker test, replace 21 by 15 in both commands and compare the output with the first 16 lines of `runs.tsv`. Each further order takes roughly three times as long. The SHA-256 digest of `runs.tsv` is `d97b72e136cab6e2943ba044caddd06ba4707ec56523dab11eb60d74c7637cde`.
 
 ## Formal statement
 
@@ -75,4 +75,4 @@ lake exe cache get
 lake build
 ~~~
 
-The axiom reports for all three theorems list `propext`, `Classical.choice` and `Quot.sound`. The Python and C++ programs run independently of Lean.
+The axiom reports for `Xray.sharp`, `Xray.long_runs` and `Runs.upper` list `propext`, `Classical.choice` and `Quot.sound`. The Python and C++ programs run independently of Lean.

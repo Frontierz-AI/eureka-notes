@@ -1,6 +1,6 @@
 # Research record
 
-[Manuscripts](../papers/README.md) · [Missions](../README.md#missions) · [Corrections](CONTRIBUTING.md#replications-and-corrections)
+[Manuscripts](../papers/README.md) · [Studies](../README.md#studies) · [Corrections](CONTRIBUTING.md#replications-and-corrections)
 
 ## Preprints
 
@@ -34,6 +34,6 @@ Erich Friedman’s [Packing Center](https://erich-friedman.github.io/packing/) l
 
 | Study | Scope of verification | Further review |
 | --- | --- | --- |
-| [Permutation X-rays](../missions/permutation-x-rays/README.md) | Lean verifies the sharp bound and its attainment. Direct enumeration through order 12 agrees with the reduced counts. | The classification at equality has a separate written proof and awaits external review. |
+| [Permutation X-rays](../missions/permutation-x-rays/README.md) | Lean verifies the sharp bound and its attainment. Direct enumeration without the reductions agrees with the counts through order 12. The public program repeats this check through order ten. | The classification at equality has a separate written proof and awaits external review. |
 
 Two implementations of the same reductions give identical counts of permutation X-rays through order 21. [OEIS A289971](https://oeis.org/A289971) gives the totals through order 19.

@@ -56,7 +56,7 @@ For a law with density bounded by two, domination in convex order by the uniform
 
 Pau Garcia-Milà · 15 December 2026 · [DOI 10.5281/zenodo.25236271](https://doi.org/10.5281/zenodo.25236271) · [Source and checks](https://zenodo.org/records/25236271/files/Averaged-differences.zip)
 
-For every $t \geq 32768$ we construct a random set of exactly $t$ integers. The expected number of pairs at each positive distance is at most one, and the span is less than $t^2 - (4\sqrt{2}/3)t^{3/2} + (86/9)t$. Individual samples may have repeated differences.
+For every $t \geq 32768$ there is a random set of exactly $t$ integers with span less than $t^2 - (4\sqrt{2}/3)t^{3/2} + (86/9)t$ and at most one expected pair at each positive distance. This proves [Moenius’s Conjecture 6.1](https://doi.org/10.5281/zenodo.25231692). Individual samples may have repeated differences.
 
 [**Five marks and one missing distance**](five-marks/Five-marks-and-one-missing-distance.pdf)
 
@@ -70,4 +70,4 @@ Two five-mark difference triangle sets with 23 rows have minimum scope 231. The 
 
 Pau Garcia-Milà · [Construction](../missions/permutation-x-rays/README.md) · [Enumeration](../missions/permutation-x-rays/checks.md)
 
-Among permutations determined uniquely by their X-rays, the maximum number of consecutive positive entries at order $n$ is $\lfloor(n+3)/4\rfloor$. The same bound is sharp under uniqueness among doubly stochastic matrices.
+Bebeacua, Mansour, Postnikov and Severini [conjectured](https://arxiv.org/pdf/math/0506334#page=5) that if a permutation is uniquely determined by its X-ray, then the X-ray has at most two consecutive positive entries. The permutation 649281753 is uniquely determined and has three. At order $n$ the maximum is $\lfloor(n+3)/4\rfloor$, and it is the same if uniqueness is required among all doubly stochastic matrices.

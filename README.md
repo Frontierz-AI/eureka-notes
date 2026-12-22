@@ -4,24 +4,24 @@ Eureka Notes is an open research project on the transfer of methods between prob
 
 Studies with archived versions have a DOI in the [paper index](papers/README.md). For other results, please cite the manuscript and the exact revision you used.
 
-[Research method](docs/METHOD.md) · [Research record](docs/RECORD.md) · [Collaborations](docs/CONTRIBUTING.md) · [Computing resources](docs/COMPUTE.md)
+[Research method](docs/METHOD.md) · [Research record](docs/RECORD.md) · [Collaborations](docs/CONTRIBUTING.md)
 
-## Missions
+## Studies
 
-| Research problem | Status | Materials |
+| Study | Result | Materials |
 | --- | --- | --- |
 | [Perfect systems of differences with blocks of size at least four](https://doi.org/10.5281/zenodo.25488662) | A perfect system exists for every length from 42 onwards and for exactly 13 smaller positive lengths | [Preprint](https://zenodo.org/records/25488662/files/FortyTwo.pdf) · [Source and checks](https://zenodo.org/records/25488662/files/FortyTwo.zip) |
 | [Optimal resolvable Golomb rulers of orders 14 to 19](https://doi.org/10.5281/zenodo.25484572) | The minimum lengths are 155, 184, 194, 243, 265 and 318, with one shortest ruler at each order up to translation and reflection | [Preprint](https://zenodo.org/records/25484572/files/Resolvable-rulers.pdf) · [Source and checks](https://zenodo.org/records/25484572/files/Resolvable-rulers.zip) |
 | [Minimum support of a fractional tristochastic vertex](https://doi.org/10.5281/zenodo.25445269) | The minimum is 35 at order five and n² + 8 at every order n ≥ 6 | [Preprint](https://zenodo.org/records/25445269/files/Second-support.pdf) · [Source and checks](https://zenodo.org/records/25445269/files/Second-support.zip) |
 | [Slim three-way transportation polytopes with binary line sums](https://doi.org/10.5281/zenodo.25432892) | Three layers and line sums of zero or one suffice to represent any rational polytope | [Preprint](https://zenodo.org/records/25432892/files/Slim.pdf) · [Source and checks](https://zenodo.org/records/25432892/files/Slim.zip) |
 | [Two bounds for the n-queens problem](https://doi.org/10.5281/zenodo.25250955) | Both inequalities in Carter and Weakley’s Conjecture 1 fail at order 1,000 | [Preprint](https://zenodo.org/records/25250955/files/Two-inequalities.pdf) · [Lean and arithmetic check](https://zenodo.org/records/25250955/files/Two-inequalities.zip) |
-| [Optimal (7,5) and (8,5) difference triangle sets](https://doi.org/10.5281/zenodo.25249402) | With six marks per ruler, the minimum scope is 109 for seven rulers and 124 for eight | [Preprint](https://zenodo.org/records/25249402/files/Six-mark-rulers.pdf) · [Source and checks](https://zenodo.org/records/25249402/files/Six-mark-rulers.zip) |
+| [Optimal (7,5) and (8,5) difference triangle sets](https://doi.org/10.5281/zenodo.25249402) | If seven rulers with six marks each have no repeated distance, within a ruler or across the family, the longest has length at least 109. For eight rulers the bound is 124. Both are attained | [Preprint](https://zenodo.org/records/25249402/files/Six-mark-rulers.pdf) · [Source and checks](https://zenodo.org/records/25249402/files/Six-mark-rulers.zip) |
 | [Dyadic rounding for local edge colourings](https://doi.org/10.5281/zenodo.25244566) | A local list size threshold depending only on the rank bound and the surplus | [Preprint](https://zenodo.org/records/25244566/files/Local-lists.pdf) · [Source and checks](https://zenodo.org/records/25244566/files/Local-lists.zip) |
 | [Averaged differences of random sets](https://doi.org/10.5281/zenodo.25236271) | [Moenius’s Conjecture 6.1](https://doi.org/10.5281/zenodo.25231692) for sets of fixed size with at most one pair per distance in expectation | [Preprint](https://zenodo.org/records/25236271/files/Averaged-differences.pdf) · [Source and checks](https://zenodo.org/records/25236271/files/Averaged-differences.zip) |
-| [Five-mark difference triangle sets](missions/five-marks/README.md) | Minimum scope 231 at 23 rows. [Orden, §8](https://doi.org/10.5281/zenodo.25180008) reports the checks | [Preprint](https://doi.org/10.5281/zenodo.25168208) · [Data](papers/five-marks/Five-marks-data.zip) |
+| [Five-mark difference triangle sets](missions/five-marks/README.md) | If 23 rulers with five marks each have no repeated distance, the longest has length at least 231, and this is attained. The minimum is also found for 25 through 30 rulers. [Orden, §8](https://doi.org/10.5281/zenodo.25180008) reports his checks. Craig Vander Galien independently attained the minimum for 23, 25 and 26 | [Preprint](https://doi.org/10.5281/zenodo.25168208) · [Data](papers/five-marks/Five-marks-data.zip) |
 | [Geometric packing and illumination](missions/packing/README.md) | 18 entries in Erich Friedman’s Packing Center | [Published tables](missions/packing/README.md#published-tables) · [Certificates](missions/packing/bounds.md) |
-| [Sums of two dependent uniforms](missions/uniform-sums/README.md) | Density-two criterion formalized in Lean | [Preprint](https://doi.org/10.5281/zenodo.25242927) · [Lean and checks](https://zenodo.org/records/25242927/files/Uniform-sums-checks.zip) |
-| [Positive runs in permutation X-rays](missions/permutation-x-rays/README.md) | Sharp bound formalized in Lean. Classification awaiting external review | [Manuscript](papers/permutation-x-rays/Permutation-X-rays.pdf) · [Proof](missions/permutation-x-rays/lean/Xray.lean) |
+| [Sums of two dependent uniforms](missions/uniform-sums/README.md) | A law with density at most two is the law of a sum of two standard uniforms exactly when it is below the law of 2U in convex order, where U is uniform on [0,1]. Formalized in Lean | [Preprint](https://doi.org/10.5281/zenodo.25242927) · [Lean and checks](https://zenodo.org/records/25242927/files/Uniform-sums-checks.zip) |
+| [Positive runs in permutation X-rays](missions/permutation-x-rays/README.md) | Among permutations of order n uniquely determined by their X-rays, the longest run of positive entries is ⌊(n + 3)/4⌋. Formalized in Lean. Classification of the equality cases awaiting external review | [Manuscript](papers/permutation-x-rays/Permutation-X-rays.pdf) · [Proof](missions/permutation-x-rays/lean/Xray.lean) |
 
 ## Research protocol
 
@@ -29,4 +29,8 @@ The search can begin with an open problem or with a method whose range of applic
 
 ![The Eureka Notes protocol. Model A proposes correspondences. A researcher selects a problem and develops a candidate solution with Model A. Model B tests the argument before the researcher evaluates the claim.](docs/figures/protocol.svg)
 
-[Computational checks](missions/README.md#verification) · [Replications and corrections](docs/CONTRIBUTING.md#replications-and-corrections)
+[Running the checks](missions/README.md) · [Replications and corrections](docs/CONTRIBUTING.md#replications-and-corrections)
+
+## License
+
+The text, figures, data, programs and Lean files are licensed under [CC BY 4.0](LICENSE). The five-mark set 23a and the sets with 25 through 30 rows adapt [data by Tyler Satchel Orden](https://doi.org/10.5281/zenodo.24764695), also available under CC BY 4.0.

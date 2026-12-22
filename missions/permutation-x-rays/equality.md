@@ -2,6 +2,8 @@
 
 [Statement and construction](README.md) · [Proof of the bound](bound.md) · [Computational checks](checks.md)
 
+This classification is a written argument and has not been formalized. The Lean proof covers the bound and its attainment.
+
 **Proposed theorem.** For $k\ge1$ the only permutations at order $4k+1$ uniquely determined by their X-rays with a run of $k+1$ positive entries are the [displayed construction](README.md#construction-at-equality) and its half-turn $\pi^*(i)=4k+2-\pi(4k+2-i)$.
 
 Use the block path and the selection of pairs from the [row count](bound.md#4-counting-the-rows). The label of cell $(i,j)$ is $i+j-1$. The argument uses the reversal property proved there.

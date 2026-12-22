@@ -1,6 +1,6 @@
 # A sharp density bound for sums of uniforms
 
-Pau Garcia-Milà · Eureka Notes · [Preprint](https://doi.org/10.5281/zenodo.25242927) · [Reproduction](README.md#verification)
+Pau Garcia-Milà · Eureka Notes · [Preprint](https://doi.org/10.5281/zenodo.25242927) · [Reproduction](README.md#verification-and-provenance)
 
 **Abstract.** Chaudhary and Khandelwal asked whether convex order characterizes the laws of sums of two standard uniform random variables when the density of the sum is bounded by two. We prove that it does. The main inequality concerns two finite ordered sets. At a maximizer the multipliers of the active pair constraints define a weighted graph. A bound on its degrees gives the inequality, from which a grid approximation yields a coupling with the prescribed sum law.
 
@@ -23,7 +23,7 @@ Any attainable sum with distribution function $F$ satisfies $F(x)+F(2x)\le 2x$. 
 
 ![At the critical value the two intervals exhaust the region where the staircase exceeds the line.](figures/density.svg)
 
-*Figure 1.* At $c=2$ the tail constraint is tight. The step function counts how many summands must be below $3/4$ at a given sum, away from the endpoints. It exceeds $(8-4s)/3$ on the two occupied intervals.
+*Figure 1.* At $c=2$ the tail constraint is tight. The step function counts how many summands must be below $3/4$ at a given sum, away from the endpoints. It exceeds $(8-4s)/3$ in the interiors of the two occupied intervals.
 
 ## 1. A finite inequality
 
@@ -63,7 +63,7 @@ is nonpositive. This includes coincident $x_i$, intervals of length zero and equ
 
 Write $V=2-S$. Consider consecutive cells $(a_j,b_j]$ of any partition of $[0,2]$. Moving the mass of each cell as far right as the density cap allows gives the intervals above, with $2z_j=\Pr(V\in(a_j,b_j])$. The second condition expresses a lower bound on the first moment of every part of a law in convex order. Section 6 proves it directly.
 
-The third condition connects the two ordered sets. For example, take $x_i=i/n$ and cells with $b_j=(j+1)/n$. If $i+k\le j$, we need $D_j\ge c_i+c_k$. Thus the relevant pairs are indexed by antidiagonals of a square array. Section 7 uses this observation to test arbitrary continuous functions.
+The third condition connects the two ordered sets. For example, take $x_i=i/n$ and cells with $b_j=(j+1)/n$. For $i,k\lt n$ with $i+k\le j$, we need $D_j\ge c_i+c_k$. Thus the relevant pairs are indexed by antidiagonals of a square array. Section 7 uses this observation to test arbitrary continuous functions.
 
 ## 2. Reduction at a maximum
 
@@ -345,7 +345,7 @@ $$
 \sum_{j=0}^{2r-1}\Pr(S\ge v_j)\le2\sum_{i=0}^{r-1}(1-u_i).
 $$
 
-Consecutive equal knots give bins of zero mass. A final threshold at one contributes zero on the right. The corresponding term on the left vanishes since $G(0)=0$.
+Consecutive equal knots give bins of zero mass. If $u_{r-1}=1$, the last summand on the right vanishes. On the left, $v_{2r-2}=v_{2r-1}=2$, so both final terms equal $G(0)=0$.
 
 The preceding display is equation (4.1) of the cited paper after the change of indices. Together with $\mathbb E S=1$ it gives the criterion in their Theorem 4.1. The proof in Sections 7 and 8 constructs the coupling directly.
 
@@ -368,7 +368,7 @@ The convex order in the statement requires a finite first moment and tests conti
 
 The example establishing sharpness is due to Chaudhary and Khandelwal.
 
-This work is part of Eureka Notes, a public research project on the transfer of methods between problems with shared mathematical structure. Two state-of-the-art language models were used in this study. OpenAI’s GPT-6.3 Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the written proof.
+This work is part of Eureka Notes, a public research project on the transfer of methods between problems with shared mathematical structure. Two state-of-the-art language models were used in this study. OpenAI’s GPT-6.3 Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the written proof of Theorem 1.
 
 ### Reference
 

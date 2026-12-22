@@ -1,6 +1,6 @@
-name: Propose a research mission
-description: Suggest an open question, a transferable method, or a correspondence between them.
-title: "[Mission] "
+name: Propose a problem or a method
+description: Suggest an open problem, an argument that might apply elsewhere, or a link between the two.
+title: "[Proposal] "
 body:
   - type: markdown
     attributes:
@@ -26,10 +26,8 @@ body:
   - type: textarea
     id: significance
     attributes:
-      label: Scientific significance
-      description: What result would the proposed study establish or improve?
-    validations:
-      required: true
+      label: What would be new
+      description: Which known result would this improve or answer?
   - type: textarea
     id: correspondence
     attributes:
@@ -39,7 +37,7 @@ body:
     id: test
     attributes:
       label: First test
-      description: Which counterexample, bound, measurement, or comparison would distinguish the proposal from an existing explanation?
+      description: Which small case, bound or counterexample would you check first?
   - type: textarea
     id: collaboration
     attributes:

@@ -13,11 +13,11 @@ $$
 
 The sufficiency proof reduces the problem to an inequality on two finite ordered sets. At a maximizer, the multipliers of the active pair constraints define a weighted graph. A degree bound gives the finite inequality. Approximation on a grid then yields a coupling with the required marginals and sum law.
 
-Chaudhary and Khandelwal’s [Proposition 5.1](https://arxiv.org/pdf/2610.24197v2#page=17) supplies counterexamples for every larger density bound. The connection with [permutation X-rays](../../docs/METHOD.md#from-discrete-tomography-to-probability) concerns a lattice representation of attainable sums.
+Chaudhary and Khandelwal’s [Proposition 5.1](https://arxiv.org/pdf/2610.24197v2#page=17) supplies counterexamples for every larger density bound. We came to this question from [permutation X-rays](../../docs/METHOD.md#from-discrete-tomography-to-probability). After normalization, the X-ray of a permutation is the law of a sum of two uniform variables, with the sum supported on a lattice.
 
-## Verification
+## Verification and provenance
 
-The archived supplement includes the proof of sharpness and instructions for replaying all 503 declarations. The instructions below cover the files in this repository.
+The archived supplement adds a Lean proof of sharpness and replays 503 declarations, of which 468 belong to `UniformSums`, one to `Problem51` and 34 to `Sharpness`. This repository omits `Sharpness`. The instructions below replay `UniformSums`.
 
 The theorem `Packing.density_two_iff` in [UniformSums.lean](lean/UniformSums.lean) proves both implications. [Problem51.lean](lean/Problem51.lean) states the sufficiency implication using the expectation of $f(2U)$ as in the original problem.
 
@@ -32,3 +32,5 @@ lake env lean --run Recheck.lean .lake/build/lib/lean/UniformSums.olean
 ~~~
 
 [Recheck.lean](lean/Recheck.lean) imports the dependencies into a fresh environment and replays all 468 declarations of `UniformSums`. The axiom report for the main theorem contains `propext`, `Classical.choice`, and `Quot.sound`.
+
+This work is part of Eureka Notes, a public research project on the transfer of methods between problems with shared mathematical structure. Two state-of-the-art language models were used in this study. OpenAI’s GPT-6.3 Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the written proof of Theorem 1.

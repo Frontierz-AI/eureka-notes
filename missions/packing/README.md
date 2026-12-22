@@ -27,9 +27,9 @@ For each integer $k$ from 1 through $n$, place a rectangle of dimensions $k \tim
 
 ![Axis-parallel packing of rectangles of sizes 1 × 2 through 49 × 98 in a square of side 285](figures/packing.svg)
 
-### Why the area bound rounds up
+For 49 pieces, a CP-SAT search started from a layout of side 286 and moved a subset of the rectangles to make room for a missing piece. The [resulting coordinates](dominoes/49.txt) establish feasibility at side 285.
 
-A CP-SAT search improved a layout of side 286 by moving a subset of rectangles to accommodate a missing piece. The [resulting coordinates](dominoes/49.txt) establish feasibility at side 285.
+### Why the area bound rounds up
 
 The total area is $2\sum_{k=1}^{49}k^2=80{,}850$, whereas $284^2=80{,}656$. To exclude real side lengths between 284 and 285, place the lower-left corner of the containing square at the origin and round each lower-left rectangle coordinate down. Whenever two rectangles are separated horizontally, integer width $w$ gives
 
@@ -40,8 +40,6 @@ $$
 Vertical separations and boundary constraints are preserved in the same way. Each pair retains a separating axis. Consequently, any packing of side $s$ yields one of side $\lfloor s\rfloor$. The area inequality now excludes every side below 285. The same argument gives the minimum of 235 for 43 rectangles.
 
 ### Seven smaller squares
-
-Pau Garcia-Milà · Eureka Notes · December 2026
 
 For 50 pieces the total area is 85,850. A square of side 293 has area 85,849. The [coordinates for side 294](dominoes/50-294.txt) therefore attain the minimum. The same rounding argument proves optimality in the six other cases below, under the axis-parallel convention.
 
@@ -57,15 +55,15 @@ The previous constructions and side lengths come from [Erich Friedman’s table]
 | 48 | Yanis Gomes | 277 | [276](dominoes/48.txt) | 76,048 | 423 |
 | 50 | Pau Garcia-Milà | 295 | [294](dominoes/50-294.txt) | 85,850 | 1 |
 
-Each coordinate file begins with the side length. Each remaining row gives the index, the two lower-left coordinates, the width and the height of one piece. The origin is at the lower left. OpenAI’s GPT-6.3 Astra was used to develop the packing searches and verification programs. The [coordinate check](verify.py) tests the dimensions, containment and pairwise separation directly.
+Each coordinate file begins with the side length. Each remaining row gives the index, the two lower-left coordinates, the width and the height of one piece. The origin is at the lower left. The [coordinate check](verify.py) tests the dimensions, containment and pairwise separation directly.
 
-For 46 pieces, the construction above gives side 260. Whether side 259 is possible remains open here.
+For 46 pieces, the construction above gives side 260, one more than the lower bound of 259. We have not determined whether side 259 is possible.
 
 ## Other objectives
 
-For points in the unit disk, the objective is the sum of the nearest-neighbor distances. For lights, it is the minimum over the disk of the sum of inverse squared distances to the sources. The ellipse problem maximizes the sum of radii of disjoint disks in an ellipse of perimeter at most $2\pi$.
+For points in the unit disk, we maximize the sum of the nearest-neighbor distances. For lights, we maximize the lowest intensity in the disk, where intensity is the sum of inverse squared distances to the sources. The ellipse problem maximizes the sum of radii of disjoint disks in an ellipse of perimeter at most $2\pi$.
 
-## Verification
+## Verification and provenance
 
 The [verifier](verify.py) reads decimal coordinates as rational numbers. The [certificate derivations](bounds.md) cover containment, perimeter, and the minimum light intensity over the entire disk.
 
@@ -73,4 +71,6 @@ The [verifier](verify.py) reads decimal coordinates as rational numbers. The [ce
 python3 -B missions/packing/verify.py
 ~~~
 
-The [49-piece entry](dominoes/49.txt) was revised from 286 to 285 on 12 December 2026. [Correspondence and dates](../../docs/RECORD.md).
+The [49-piece entry](dominoes/49.txt) was revised from 286 to 285 on 12 December 2026.
+
+OpenAI’s GPT-6.3 Astra was used to develop the packing searches and verification programs.

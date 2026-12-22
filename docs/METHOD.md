@@ -1,6 +1,6 @@
 # Method transfer and adversarial review
 
-[Research record](RECORD.md) · [Missions](../README.md#missions) · [Research proposals](CONTRIBUTING.md)
+[Research record](RECORD.md) · [Studies](../README.md#studies) · [Research proposals](CONTRIBUTING.md)
 
 Given an open problem, we look for a formulation in which it satisfies the hypotheses of a known result. The converse search begins with the argument itself. We identify the hypotheses used at each step and look for other problems in which those hypotheses hold.
 
