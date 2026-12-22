@@ -32,4 +32,4 @@ When a second calculation is possible, the reviewer can first record a result us
 
 ## Research roles
 
-Pau Garcia-Milà directed the initial studies. In the [five-mark study](../studies/five-marks/README.md#verification-and-provenance), OpenAI’s GPT-6.3 Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the finite results. The [research record](RECORD.md) gives the scope of each check. The author of each manuscript is responsible for its conclusions.
+Pau Garcia-Milà directed the initial studies. In the [five-mark study](../studies/five-marks/README.md#verification-and-provenance), OpenAI’s GPT 6.3-Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the finite results. The [research record](RECORD.md) gives the scope of each check. The author of each manuscript is responsible for its conclusions.

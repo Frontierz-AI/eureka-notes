@@ -69,4 +69,4 @@ The [version hosted by Postnikov](https://math.mit.edu/~apost/papers/xray.pdf#pa
 
 ## Verification and provenance
 
-This work is part of Eureka Notes, a public research project on the transfer of methods between problems with shared mathematical structure. Two state-of-the-art language models were used in this study. OpenAI’s GPT-6.3 Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the proofs and finite computations.
+This work is part of Eureka Notes, a public research project on the transfer of methods between problems with shared mathematical structure. Two state-of-the-art language models were used in this study. OpenAI’s GPT 6.3-Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the proofs and finite computations.

@@ -368,7 +368,7 @@ The convex order in the statement requires a finite first moment and tests conti
 
 The example establishing sharpness is due to Chaudhary and Khandelwal.
 
-This work is part of Eureka Notes, a public research project on the transfer of methods between problems with shared mathematical structure. Two state-of-the-art language models were used in this study. OpenAI’s GPT-6.3 Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the written proof of Theorem 1.
+This work is part of Eureka Notes, a public research project on the transfer of methods between problems with shared mathematical structure. Two state-of-the-art language models were used in this study. OpenAI’s GPT 6.3-Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the written proof of Theorem 1.
 
 ### Reference
 

@@ -4,6 +4,18 @@ Please cite the version of the study you used. For a working paper, include the 
 
 ## Preprints
 
+[**Counting Langford and Skolem sequences**](https://zenodo.org/records/25530632/files/Langford.pdf)
+
+Pau Garcia-Milà · 22 December 2026 · [DOI 10.5281/zenodo.25530632](https://doi.org/10.5281/zenodo.25530632) · [Source and checks](https://zenodo.org/records/25530632/files/Langford.zip)
+
+[Zan Pan’s Conjecture 5](https://zenodo.org/records/13824675/files/langford.pdf#page=2) proposes a prime product for the exponential coefficient of the number of Langford pairs. The preprint proves that the coefficient exists for every fixed multiplicity and is the same for Langford and Skolem sequences. For Langford pairs it is below two thirds, and the proposed product is above two thirds.
+
+[**Lower bounds for three-term van der Waerden numbers**](https://zenodo.org/records/25528633/files/Van-der-Waerden.pdf)
+
+Pau Garcia-Milà · 22 December 2026 · [DOI 10.5281/zenodo.25528633](https://doi.org/10.5281/zenodo.25528633) · [Source and checks](https://zenodo.org/records/25528633/files/Van-der-Waerden.zip)
+
+[Heule](https://doi.org/10.4310/JOC.2017.v8.n3.a1) conjectured that W(r,3) ≥ r³ for every r ≥ 2. [Lodha’s table](https://doi.org/10.5281/zenodo.25082920) of December 2026 marks eight cases with r ≤ 24 as open. The preprint proves two of them, r = 20 and r = 24. It also proves W(p,3) > p³ − p for every odd prime p, part of which was known. The bound for 20 colors depends on a computer check of an explicit coloring.
+
 [**Perfect systems of differences with blocks of size at least four**](https://zenodo.org/records/25488662/files/FortyTwo.pdf)
 
 Pau Garcia-Milà · 21 December 2026 · [DOI 10.5281/zenodo.25488662](https://doi.org/10.5281/zenodo.25488662) · [Source and checks](https://zenodo.org/records/25488662/files/FortyTwo.zip)

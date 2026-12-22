@@ -33,4 +33,4 @@ lake env lean --run Recheck.lean .lake/build/lib/lean/UniformSums.olean
 
 [Recheck.lean](lean/Recheck.lean) imports the dependencies into a fresh environment and replays all 468 declarations of `UniformSums`. The axiom report for the main theorem contains `propext`, `Classical.choice`, and `Quot.sound`.
 
-This work is part of Eureka Notes, a public research project on the transfer of methods between problems with shared mathematical structure. Two state-of-the-art language models were used in this study. OpenAI’s GPT-6.3 Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the written proof of Theorem 1.
+This work is part of Eureka Notes, a public research project on the transfer of methods between problems with shared mathematical structure. Two state-of-the-art language models were used in this study. OpenAI’s GPT 6.3-Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the written proof of Theorem 1.

@@ -14,6 +14,10 @@ It verifies the finite data of the four studies, compares the five-mark suppleme
 
 ## In the Zenodo supplements
 
+In the extracted [Langford and Skolem supplement](https://zenodo.org/records/25530632/files/Langford.zip), run `python3 -B verify_pairs.py`, `python3 -B check_sections.py` and `python3 -B triples/verify.py` with Python 3.10 or later and assertions enabled. Compare the outputs with `verify_pairs.txt`, `check_sections.txt` and `triples/check.txt`, respectively.
+
+In the extracted [van der Waerden supplement](https://zenodo.org/records/25528633/files/Van-der-Waerden.zip), run `python3 verify.py certificates/*.txt` with Python 3.10 or later. Each of the eleven lines ends with “0 monochromatic progressions”.
+
 In the [supplement on perfect systems of differences](https://zenodo.org/records/25488662/files/FortyTwo.zip), open the `FortyTwo` directory and run `python3 -B descending.py` with Python 3.10 or later. The first 28 lines cover the excluded lengths below 42. Run `python3 -B construir.py 530 --out example-530.txt` to construct 85 blocks of size four and two of size five. Their differences cover 1 to 530 exactly once.
 
 In the [resolvable ruler supplement](https://zenodo.org/records/25484572/files/Resolvable-rulers.zip), open `Resolvable-rulers/supplement` and run `python3 -B check.py` with Python 3.9 or later. This checks the search records and the rulers they contain. Run `python3 -B independent/audit.py --census tables` to check the records for the modular thresholds.

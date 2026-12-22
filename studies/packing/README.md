@@ -73,4 +73,4 @@ python3 -B studies/packing/verify.py
 
 The [49-piece entry](dominoes/49.txt) was revised from 286 to 285 on 12 December 2026.
 
-OpenAI’s GPT-6.3 Astra was used to develop the packing searches and verification programs.
+OpenAI’s GPT 6.3-Astra was used to develop the packing searches and verification programs.
