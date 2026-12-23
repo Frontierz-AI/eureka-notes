@@ -4,6 +4,12 @@ Please cite the version of the study you used. For a working paper, include the 
 
 ## Preprints
 
+[**Vacancies after random greedy matching in regular hypergraphs of bounded codegree**](https://zenodo.org/records/25572214/files/Vacancies.pdf)
+
+Pau Garcia-Milà · 23 December 2026 · [DOI 10.5281/zenodo.25572214](https://doi.org/10.5281/zenodo.25572214)
+
+Random greedy matching scans the edges of a hypergraph in random order and keeps each edge that is disjoint from those already kept. The preprint finds the asymptotic number of uncovered vertices, with its constant, in regular uniform hypergraphs where every pair of vertices lies in a bounded number of edges. There is no condition on short cycles, and every Latin square is a case. The upper bound of this order is due to [Kang, Lee and Methuku](https://github.com/methuku-git-hub/random-greedy-matching-lean). The convergence with this constant is due to [Keevash](https://arxiv.org/abs/2610.20414v1) for nearly regular hypergraphs with few short cycles, under a stability hypothesis.
+
 [**A sharp permanent bound for C4-free matrices**](https://zenodo.org/records/25569894/files/Fano.pdf)
 
 Pau Garcia-Milà · 23 December 2026 · [DOI 10.5281/zenodo.25569894](https://doi.org/10.5281/zenodo.25569894) · [Source and checks](https://zenodo.org/records/25569894/files/Fano.zip)
