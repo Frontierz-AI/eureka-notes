@@ -14,6 +14,10 @@ It verifies the finite data of the four studies, compares the five-mark suppleme
 
 ## In the Zenodo supplements
 
+In the extracted [supplement on C4-free matrices](https://zenodo.org/records/25569894/files/Fano.zip), run `python3 -B verify.py`, `python3 -B enumeration.py` and `python3 -B enumeration2.py` with Python 3.10 or later. Compare the outputs with `verify.log`, `enumeration.log` and `enumeration2.log`, respectively.
+
+In the extracted [transit zone supplement](https://zenodo.org/records/25569898/files/Transit-zone.zip), run `python3 -B validate.py` with NumPy, SciPy and one numerical thread, and compare the output with `validate.log`. `README.md` gives the recorded versions and the commands that start from the catalogues.
+
 In the extracted [26-team supplement](https://zenodo.org/records/25568263/files/Teams-26.zip), run `python3 verify.py` with Python 3.10 or later. The last line reads “Relaxation 325. Integer optimum 323.”
 
 In the extracted [supplement on symmetric configurations](https://zenodo.org/records/25568269/files/Subsystems.zip), run `python3 verify/check.py` and `python3 verify/rational.py` with Python 3.9 or later. Compare the outputs with `verify/check.txt` and `verify/rational.txt`, respectively.

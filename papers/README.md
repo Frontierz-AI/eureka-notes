@@ -4,6 +4,18 @@ Please cite the version of the study you used. For a working paper, include the 
 
 ## Preprints
 
+[**A sharp permanent bound for C4-free matrices**](https://zenodo.org/records/25569894/files/Fano.pdf)
+
+Pau Garcia-Milà · 23 December 2026 · [DOI 10.5281/zenodo.25569894](https://doi.org/10.5281/zenodo.25569894) · [Source and checks](https://zenodo.org/records/25569894/files/Fano.zip)
+
+[Araujo, Balogh and Wang](https://doi.org/10.1016/j.laa.2022.03.020) conjectured that a binary matrix of order r with at most 3r ones, in which no two rows share more than one column containing a one, has permanent at most 24^(r/7). The preprint proves the conjecture and determines the case of equality. A stronger bound in terms of the number of ones gives the exact exponential growth rate at every mean row sum between one and three.
+
+[**Earth’s transit zone over ten millennia**](https://zenodo.org/records/25569898/files/Transit-zone.pdf)
+
+Pau Garcia-Milà · 23 December 2026 · [DOI 10.5281/zenodo.25569898](https://doi.org/10.5281/zenodo.25569898) · [Source and checks](https://zenodo.org/records/25569898/files/Transit-zone.zip)
+
+Earth can be seen crossing the Sun only from a narrow band on the sky, which moves with the plane of Earth’s orbit. The preprint follows the stars of two Gaia samples through that band over 9,999 years, with the plane fixed and with the plane moving. The effect of the changing ecliptic was already known. The preprint applies it to the full nearby samples of both releases. The tables and figures are available under CC BY-NC 4.0.
+
 [**A 26-team counterexample for home-away pattern sets**](https://zenodo.org/records/25568263/files/Teams-26.pdf)
 
 Pau Garcia-Milà · 23 December 2026 · [DOI 10.5281/zenodo.25568263](https://doi.org/10.5281/zenodo.25568263) · [Source and checks](https://zenodo.org/records/25568263/files/Teams-26.zip)
