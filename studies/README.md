@@ -14,6 +14,14 @@ It verifies the finite data of the four studies, compares the five-mark suppleme
 
 ## In the Zenodo supplements
 
+In the extracted [26-team supplement](https://zenodo.org/records/25568263/files/Teams-26.zip), run `python3 verify.py` with Python 3.10 or later. The last line reads “Relaxation 325. Integer optimum 323.”
+
+In the extracted [supplement on symmetric configurations](https://zenodo.org/records/25568269/files/Subsystems.zip), run `python3 verify/check.py` and `python3 verify/rational.py` with Python 3.9 or later. Compare the outputs with `verify/check.txt` and `verify/rational.txt`, respectively.
+
+In the extracted [supplement on the group of order 173](https://zenodo.org/records/25568267/files/Order-173.zip), compile `lattice.cpp` with a C++17 compiler and run `./lattice 173 19`. The run ends with “No matrix of total weight at most 19”.
+
+In the extracted [supplement on omnibus progressions](https://zenodo.org/records/25568272/files/Omnibus-progressions.zip), run `python3 -B recount.py`, `python3 -B check.py` and `python3 -B gaps.py` with Python 3.10 or later. The first two outputs are printed in `README.md`.
+
 In the extracted [Langford and Skolem supplement](https://zenodo.org/records/25530632/files/Langford.zip), run `python3 -B verify_pairs.py`, `python3 -B check_sections.py` and `python3 -B triples/verify.py` with Python 3.10 or later and assertions enabled. Compare the outputs with `verify_pairs.txt`, `check_sections.txt` and `triples/check.txt`, respectively.
 
 In the extracted [van der Waerden supplement](https://zenodo.org/records/25528633/files/Van-der-Waerden.zip), run `python3 verify.py certificates/*.txt` with Python 3.10 or later. Each of the eleven lines ends with “0 monochromatic progressions”.
@@ -24,7 +32,7 @@ In the [resolvable ruler supplement](https://zenodo.org/records/25484572/files/R
 
 In the extracted [tristochastic supplement](https://zenodo.org/records/25539692/files/Second-support.zip), run `python3 -B verify.py` with Python 3.10 or later and assertions enabled. The program checks the examples, counts the labeled minimizers at orders three through seven and tests the construction through order 32.
 
-In the extracted [three-layer supplement](https://zenodo.org/records/25432892/files/Slim.zip), run `python3 -BO checks.py` with Python 3.10 or later. It stops with an error if a check fails. The 24 rows of `checks.txt` come from `python3 -BO sweep.py i 24` for `i` from 0 to 23. `README.md` in the same archive also gives examples with denominators 3 and 101.
+In the extracted [three-layer supplement](https://zenodo.org/records/25568273/files/Slim.zip), run `python3 -BO checks.py` with Python 3.10 or later. It stops with an error if a check fails. The 24 rows of `checks.txt` come from `python3 -BO sweep.py i 24` for `i` from 0 to 23. `README.md` in the same archive also gives examples with denominators 3 and 101.
 
 In the extracted [queens supplement](https://zenodo.org/records/25250955/files/Two-inequalities.zip), run `python3 -B arithmetic.py` and compare the output with `arithmetic.log`. Lean 4.24.0 checks the two finite inequalities with `lean -DwarningAsError=true -s 65536 Thousand.lean`.
 

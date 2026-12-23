@@ -4,6 +4,30 @@ Please cite the version of the study you used. For a working paper, include the 
 
 ## Preprints
 
+[**A 26-team counterexample for home-away pattern sets**](https://zenodo.org/records/25568263/files/Teams-26.pdf)
+
+Pau Garcia-Milà · 23 December 2026 · [DOI 10.5281/zenodo.25568263](https://doi.org/10.5281/zenodo.25568263) · [Source and checks](https://zenodo.org/records/25568263/files/Teams-26.zip)
+
+[Briskorn](https://doi.org/10.1016/j.orl.2007.09.009) conjectured that a home-away pattern set admits a complete schedule whenever the linear relaxation attains the total number of matches. The preprint gives a set for 26 teams in which the relaxation attains 325 and the largest schedule has 323. The argument can be followed by hand. The smallest number of teams for which this happens is not determined.
+
+[**Subsystems and norm conditions for symmetric configurations of deficiency two**](https://zenodo.org/records/25568269/files/Subsystems.pdf)
+
+Pau Garcia-Milà · 23 December 2026 · [DOI 10.5281/zenodo.25568269](https://doi.org/10.5281/zenodo.25568269) · [Source and checks](https://zenodo.org/records/25568269/files/Subsystems.zip)
+
+A symmetric configuration has as many points as lines, k points on each line, k lines through each point and at most one line through two points. The preprint excludes five cases with two points more than the least possible number, for k equal to 13, 15, 18, 24 and 26. The case of 15 rules out a 15-regular graph of girth six with 426 vertices.
+
+[**Presenting the cyclic group of order 173**](https://zenodo.org/records/25568267/files/Order-173.pdf)
+
+Pau Garcia-Milà · 23 December 2026 · [DOI 10.5281/zenodo.25568267](https://doi.org/10.5281/zenodo.25568267) · [Source and checks](https://zenodo.org/records/25568267/files/Order-173.zip)
+
+A [question on MathOverflow](https://mathoverflow.net/questions/297351/minimal-length-presentations-of-cyclic-groups) asked in 2018 for the least length of a presentation of this group, and Derek Holt gave one of length 23. The note gives a balanced presentation of length 20 and proves that no presentation is shorter. The proof can be followed by hand.
+
+[**How long can an omnibus progression continue?**](https://zenodo.org/records/25568272/files/Omnibus-progressions.pdf)
+
+Pau Garcia-Milà · 23 December 2026 · [DOI 10.5281/zenodo.25568272](https://doi.org/10.5281/zenodo.25568272) · [Source and checks](https://zenodo.org/records/25568272/files/Omnibus-progressions.zip)
+
+An omnibus move lowers the bass by a semitone and raises one other voice. Hayden Pyle stated two conjectures about how far such progressions continue and asked about scales of other sizes. Two papers of October 2026 in the [GPT-6 Astra Musical Edition](https://github.com/NoahWLono/GPT-6-Astra-Musical-Edition) already contain most of the twelve-note case, and the preprint credits them. It adds the criterion of three moves, the other scales and a proof that a closed progression returns the four voices to their original notes exactly when its number of moves is a multiple of 36.
+
 [**Counting Langford and Skolem sequences**](https://zenodo.org/records/25530632/files/Langford.pdf)
 
 Pau Garcia-Milà · 22 December 2026 · [DOI 10.5281/zenodo.25530632](https://doi.org/10.5281/zenodo.25530632) · [Source and checks](https://zenodo.org/records/25530632/files/Langford.zip)
@@ -34,9 +58,9 @@ Pau Garcia-Milà · 20 December 2026, version 1.1 of 22 December 2026 · [DOI 10
 
 [Fischer and Swart](https://doi.org/10.1016/0024-3795%2885%2990075-8) asked how few positive entries a vertex of the tristochastic polytope can have if it has a fractional entry. The minima of 17 and 25 for orders three and four were known. The preprint gives 35 for order five and n² + 8 for every order n ≥ 6.
 
-[**Slim three-way transportation polytopes with binary line sums**](https://zenodo.org/records/25432892/files/Slim.pdf)
+[**Slim three-way transportation polytopes with binary line sums**](https://zenodo.org/records/25568273/files/Slim.pdf)
 
-Pau Garcia-Milà · 20 December 2026 · [DOI 10.5281/zenodo.25432892](https://doi.org/10.5281/zenodo.25432892) · [Source and checks](https://zenodo.org/records/25432892/files/Slim.zip)
+Pau Garcia-Milà · 20 December 2026, version 1.1 of 23 December 2026 · [DOI 10.5281/zenodo.25568273](https://doi.org/10.5281/zenodo.25568273) · [Source and checks](https://zenodo.org/records/25568273/files/Slim.zip)
 
 Every rational polytope is rationally affinely isomorphic to the full set of nonnegative three-layer tables with suitable prescribed line sums of zero or one. Each line contains at most three admissible cells. The construction answers two questions in [Section 7 of Yu’s preprint](https://optimization-online.org/wp-content/uploads/2026/10/local_threshold_preprint.pdf#page=22).
 
