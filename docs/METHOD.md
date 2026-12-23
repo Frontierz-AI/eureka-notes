@@ -1,6 +1,6 @@
 # Method transfer and adversarial review
 
-[Research record](RECORD.md) · [Studies](../README.md#studies) · [Research proposals](CONTRIBUTING.md)
+[Papers and checks](../papers/README.md) · [Studies](../README.md#studies) · [Research proposals](CONTRIBUTING.md)
 
 Given an open problem, we look for a formulation in which it satisfies the hypotheses of a known result. The converse search begins with the argument itself. We identify the hypotheses used at each step and look for other problems in which those hypotheses hold.
 
@@ -32,4 +32,4 @@ When a second calculation is possible, the reviewer can first record a result us
 
 ## Research roles
 
-Pau Garcia-Milà directed the initial studies. In the [five-mark study](../studies/five-marks/README.md#verification-and-provenance), OpenAI’s GPT 6.3-Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the finite results. The [research record](RECORD.md) gives the scope of each check. The author of each manuscript is responsible for its conclusions.
+Pau Garcia-Milà directed the initial studies. In the [five-mark study](../studies/five-marks/README.md#verification-and-provenance), OpenAI’s GPT 6.3-Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the finite results. The [paper index](../papers/README.md) gives the scope of each check. The author of each manuscript is responsible for its conclusions.

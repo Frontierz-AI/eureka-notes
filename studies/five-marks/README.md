@@ -1,6 +1,6 @@
 # Five-mark difference triangle sets
 
-[Preprint on Zenodo](https://doi.org/10.5281/zenodo.25168208) · [PDF](../../papers/five-marks/Five-marks-and-one-missing-distance.pdf) · [Supplement](../../papers/five-marks/Five-marks-data.zip) · [Lean proofs](lean/README.md) · [Research record](../../docs/RECORD.md)
+[Preprint on Zenodo](https://doi.org/10.5281/zenodo.25168208) · [PDF](../../papers/five-marks/Five-marks-and-one-missing-distance.pdf) · [Supplement](../../papers/five-marks/Five-marks-data.zip) · [Lean proofs](lean/README.md) · [Papers and checks](../../papers/README.md)
 
 A five-mark difference triangle set with $n$ rows consists of $n$ rulers, each with five integer marks starting at 0, whose $10n$ positive differences are all distinct. Its scope is the length of the longest ruler, and its total length is the sum of the ruler lengths. Tyler Satchel Orden determined the minimum scope for 16–22 and 24 rows. [Problem 8.1](https://zenodo.org/records/25075688/files/paper_preprint_2026-12-10.pdf#page=23) asks for the case of 23 rows and for 25 through 30. Each of the two constructions below realizes 230 distinct positive differences on 23 rulers of length at most 231.
 

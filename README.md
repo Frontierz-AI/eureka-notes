@@ -6,7 +6,7 @@ The published results concern combinatorics, discrete geometry, group theory, pr
 
 Studies with archived versions have a DOI in the [paper index](papers/README.md). For other results, please cite the manuscript and the exact revision you used.
 
-[Research method](docs/METHOD.md) · [Research record](docs/RECORD.md) · [Collaborations](docs/CONTRIBUTING.md)
+[Research method](docs/METHOD.md) · [Papers and checks](papers/README.md) · [Collaborations](docs/CONTRIBUTING.md)
 
 ## Studies
 
