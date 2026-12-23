@@ -1,6 +1,8 @@
 # Eureka Notes
 
-Eureka Notes is an open research project on the transfer of methods between problems with shared mathematical structure. A proof may use only a few of the assumptions in the original problem. Those assumptions determine where else the argument might apply.
+Eureka Notes is a research project that originated within the [ERIA Chair](https://eriachair.com/) on Employability and Responsibility in Artificial Intelligence at the Universidad Autónoma de Madrid. It investigates the transfer of methods between problems with a common mathematical structure, and the verification of mathematical arguments developed with language models.
+
+The published results concern combinatorics, discrete geometry, group theory and probability. Each preprint states which models were used and what was checked.
 
 Studies with archived versions have a DOI in the [paper index](papers/README.md). For other results, please cite the manuscript and the exact revision you used.
 
