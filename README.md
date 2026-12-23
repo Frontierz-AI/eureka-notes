@@ -2,7 +2,7 @@
 
 Eureka Notes is a research project that originated within the [ERIA Chair](https://eriachair.com/) on Employability and Responsibility in Artificial Intelligence at the Universidad Autónoma de Madrid. It investigates the transfer of methods between problems with a common mathematical structure, and the verification of mathematical arguments developed with language models.
 
-The published results concern combinatorics, discrete geometry, group theory and probability. Each preprint states which models were used and what was checked.
+The published results concern combinatorics, discrete geometry, group theory, probability and astronomy. Each preprint states which models were used and what was checked.
 
 Studies with archived versions have a DOI in the [paper index](papers/README.md). For other results, please cite the manuscript and the exact revision you used.
 
