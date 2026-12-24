@@ -17,7 +17,7 @@ For 23a, we took 20 of the 24 rulers in D24, a perfect set of Orden’s, and sho
 
 The sets with [12](data/n12.txt), [14](data/n14.txt), [16](data/n16.txt), [18](data/n18.txt), [20](data/n20.txt), [22](data/n22.txt), and [24](data/n24.txt) rows are perfect and attain the length bound. The 24-row set has total length 5,220. By Orden’s Lemma 7.1, repeated combination with this seed gives the limiting ratio $2175/2651$, improving on $3637/4422$. Orden’s Problem 8.2 asks for perfect sets with at least 12 rows and total length less than five above the lower bound. These seven sets attain the bound. The 24-row set also answers Problem 8.3, which asks for a seed with a smaller limiting ratio than his 20-row set F20.
 
-In [Theorem 1](https://aixiv.online/pdf/2612.04734#page=1), Matthew Ayers constructs a family that attains both minima for $n=10\cdot 41^a\cdot 61^b$ with nonnegative integers $a$ and $b$. As these orders grow, the encoding-memory ratio tends to $9/11$. His argument uses an unbounded sequence of optimal inputs. The fraction $2175/2651$ above describes repeated combination starting with one fixed input.
+In [Theorem 1](https://aixiv.online/pdf/2612.04734#page=1), Matthew Ayers constructs a family that attains both minima for $n=10\cdot 41^a\cdot 61^b$ with nonnegative integers $a$ and $b$. As these orders grow, the encoding-memory ratio tends to $9/11$. His argument uses an unbounded sequence of optimal inputs, while the fraction $2175/2651$ above describes repeated combination starting with one fixed input.
 
 ## Independent constructions
 
@@ -33,7 +33,7 @@ Orden [reports in §8 of version 9](https://zenodo.org/records/25180008/files/pa
 | [29](data/n29.txt) | 291 | 293 | 7,667 | 7,727 |
 | [30](data/n30.txt) | 300 | 303 | 8,203 | 8,276 |
 
-[Matthew Ayers, p. 2](https://aixiv.online/pdf/2612.04427#page=2) gives sets of scopes 231 and 251 with 23 and 25 rows, respectively. Their missing distances are 226 and 238. The total lengths are 4,812 and 5,682. The latter lies between the values 5,677 and 5,708 in the table.
+[Matthew Ayers, p. 2](https://aixiv.online/pdf/2612.04427#page=2) gives sets of scopes 231 and 251 with 23 and 25 rows, respectively. Their missing distances are 226 and 238, and their total lengths 4,812 and 5,682; the latter lies between the values 5,677 and 5,708 in the table.
 
 Counting and parity give a lower bound of $10n$ on the scope for even $n$ and $10n+1$ for odd $n$. Our sets attain it at each size from 25 through 30. At 25 and 26 rows Vander Galien’s constructions have smaller total length than ours. The minimum total length was still open for all six sizes when [Orden revised his preprint](https://zenodo.org/records/25180008/files/paper_preprint_2026-12-10.pdf#page=25) on 14 December 2026.
 

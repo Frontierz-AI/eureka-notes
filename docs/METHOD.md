@@ -2,9 +2,9 @@
 
 [Papers and checks](../papers/README.md) · [Studies](../README.md#studies) · [Research proposals](CONTRIBUTING.md)
 
-Given an open problem, we look for a formulation in which it satisfies the hypotheses of a known result. The converse search begins with the argument itself. We identify the hypotheses used at each step and look for other problems in which those hypotheses hold.
+Given an open problem, we look for a formulation in which it satisfies the hypotheses of a known result. The converse search begins with the argument itself: we identify the hypotheses used at each step and look for other problems in which those hypotheses hold.
 
-A proposed transfer specifies how the objects in the two problems correspond and which conclusions remain valid after returning to the original variables. In an observational study this may require showing that two series share the relevant sources of variation before using one as a control for the other.
+A proposed transfer specifies how the objects in the two problems correspond and which conclusions remain valid after returning to the original variables.
 
 ## From discrete tomography to probability
 
@@ -29,7 +29,3 @@ For each proposed transfer, the researcher compares the claim with the closest r
 ![In a blinded replication the verifier records a result from the statement and source data before examining the proposed proof and code.](figures/review.svg)
 
 When a second calculation is possible, the reviewer can first record a result using only the statement and the data. In the [five-mark study](../studies/five-marks/README.md), the reviewer saw the proposed constructions and wrote a separate program to check the 27 tables.
-
-## Research roles
-
-Pau Garcia-Milà directed the initial studies. In the [five-mark study](../studies/five-marks/README.md#verification-and-provenance), OpenAI’s GPT 6.3-Astra served as the primary model and Anthropic’s Fable 5.2 as the adversarial verifier of the finite results. The [paper index](../papers/README.md) gives the scope of each check. The author of each manuscript is responsible for its conclusions.

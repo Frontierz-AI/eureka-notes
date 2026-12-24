@@ -11,13 +11,13 @@ S\le_{\mathrm{cx}}2U\quad\Longleftrightarrow\quad S\overset{d}{=}X+Y
 \quad\text{for some }X,Y\text{ each uniform on }[0,1].
 $$
 
-The sufficiency proof reduces the problem to an inequality on two finite ordered sets. At a maximizer, the multipliers of the active pair constraints define a weighted graph. A degree bound gives the finite inequality. Approximation on a grid then yields a coupling with the required marginals and sum law.
+The sufficiency proof reduces the problem to an inequality on two finite ordered sets. At a maximizer, the multipliers of the active pair constraints define a weighted graph, and a bound on its degrees gives the finite inequality. Approximation on a grid then yields a coupling with the required marginals and sum law.
 
 Chaudhary and Khandelwal’s [Proposition 5.1](https://arxiv.org/pdf/2610.24197v2#page=17) supplies counterexamples for every larger density bound. We came to this question from [permutation X-rays](../../docs/METHOD.md#from-discrete-tomography-to-probability). After normalization, the X-ray of a permutation is the law of a sum of two uniform variables, with the sum supported on a lattice.
 
 ## Verification and provenance
 
-The archived supplement adds a Lean proof of sharpness and replays 503 declarations, of which 468 belong to `UniformSums`, one to `Problem51` and 34 to `Sharpness`. This repository omits `Sharpness`. The instructions below replay `UniformSums`.
+The archived supplement adds a Lean proof of sharpness and replays 503 declarations, of which 468 belong to `UniformSums`, one to `Problem51` and 34 to `Sharpness`. This repository omits `Sharpness`, and the instructions below replay `UniformSums`.
 
 The theorem `Packing.density_two_iff` in [UniformSums.lean](lean/UniformSums.lean) proves both implications. [Problem51.lean](lean/Problem51.lean) states the sufficiency implication using the expectation of $f(2U)$ as in the original problem.
 

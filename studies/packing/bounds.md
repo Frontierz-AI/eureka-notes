@@ -4,7 +4,7 @@ The [verifier](verify.py) interprets printed decimal coordinates as rational num
 
 ## Points
 
-Scale all coordinates by a common denominator. The squared distances are integers. The integer square root of the smallest squared distance from each point gives a lower bound in scaled units. Add these and divide by the scale. The verifier also checks containment in the unit disk and distinctness.
+Scale all coordinates by a common denominator, so that the squared distances are integers. The integer square root of the smallest squared distance from each point gives a lower bound in scaled units; add these and divide by the scale. The verifier also checks containment in the unit disk and distinctness.
 
 ## Circles
 
@@ -28,7 +28,7 @@ $$
 \frac{P}{\pi}=(a+b)\sum_{j=0}^{\infty}\binom{1/2}{j}^2 h^j.
 $$
 
-Each term is at most $h$ times the preceding one. After term 12, the remaining sum is at most that term times $h/(1-h)$. The upper bound on $P/\pi$ is at most 2 for each file. If exact equality with the perimeter budget is desired, dilating the ellipse and its contents to that perimeter can only increase the score.
+Each term is at most $h$ times the preceding one, so after term 12 the remaining sum is at most that term times $h/(1-h)$. The upper bound on $P/\pi$ is at most 2 for each file. If exact equality with the perimeter budget is desired, dilating the ellipse and its contents to that perimeter can only increase the score.
 
 ## Lights
 
@@ -40,7 +40,7 @@ $$
 1/t \ge 2k-k^2t
 $$
 
-follows from $(1-kt)^2\ge 0$. At the light itself the potential is infinite. On a given square choose one $k_i$ per light, close to the reciprocal squared distance from the center. The code clips the reciprocal near a light and rounds down to a fixed denominator. Any choice preserves the inequality.
+follows from $(1-kt)^2\ge 0$. At the light itself the potential is infinite and the bound holds trivially. On a given square choose one $k_i$ per light, close to the reciprocal squared distance from the center. The code clips the reciprocal near a light and rounds down to a fixed denominator, which is allowed because any choice preserves the inequality.
 
 Write $c$ for the center of the square, $s$ for its half-width and $p_i$ for the lights, in unit-disk coordinates. For a displacement $z$ within the square, summing the inequalities gives
 
@@ -56,4 +56,4 @@ $$
 I(c+z)\ge B - m(1-\lVert c\rVert^2)-2s\lVert g-mc\rVert_1-2s^2\max(0,W-m).
 $$
 
-The code scales coordinates and coefficients to integers. It accepts a square if either bound reaches the target. It reports an error if it runs out of exact subdivisions. All three configurations pass in exact arithmetic.
+The code scales coordinates and coefficients to integers, accepts a square if either bound reaches the target and reports an error if it runs out of exact subdivisions. All three configurations pass in exact arithmetic.

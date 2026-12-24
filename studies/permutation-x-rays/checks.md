@@ -19,9 +19,9 @@ Two enumerations developed within the project give the same [table](runs.tsv) th
 
 ### Common reductions
 
-1. A unique permutation is an involution by transposition. Each search extends a partial involution by a fixed point or transposition. If a replacement already exists on the assigned rows and columns, it extends by the untouched entries of every completion. The branch can be discarded.
+1. A unique permutation is an involution by transposition. Each search extends a partial involution by a fixed point or transposition. If a replacement already exists on the assigned rows and columns, it extends by the untouched entries of every completion, so the branch can be discarded.
 2. Before inserting a new orbit the smaller problem is unique. An alternative must therefore alter a new cell. At a new transposition, transposing the alternative if needed lets us demand a change in either designated row. Neither search restricts alternative permutations to involutions.
-3. At a direct sum cut after $m$ rows, the first block contributes $m$ labels with sum $m^2$. No other choice of $m$ distinct rows and $m$ distinct columns can achieve this minimum. Both blocks are forced. Their X-rays are separated by an empty antidiagonal, so their longest runs combine by taking the larger length.
+3. At a direct sum cut after $m$ rows, the first block contributes $m$ labels with sum $m^2$. No other choice of $m$ distinct rows and $m$ distinct columns can achieve this minimum, so both blocks are forced. Their X-rays are separated by an empty antidiagonal, so their longest runs combine by taking the larger length.
 
 ### Two algorithms
 

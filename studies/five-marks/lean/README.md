@@ -22,4 +22,4 @@ lake build
 
 [Lengths.lean](Lengths.lean) proves the sum lower bound for arbitrary scope. Each `DTSn.lean` checks its displayed rows inside the kernel. For a family attaining the rounded lower bound, a minimum-sum theorem compares it with arbitrary admissible families of the same size. The `improvement` theorems cover the sets with 14, 16, 18, 20, 22 and 24 rows. They show, by cross multiplication, that each has a smaller constant $10S/(10n^2+n)$ than Orden’s 20-row set F20, where $S$ is the total length. For F20, $S=3637$ and $10n^2+n=4020$.
 
-The limiting encoding-memory ratio $2175/2651$ is not formalized. It follows from the recurrence in Section 5 of the [preprint](../../../papers/five-marks/Five-marks-and-one-missing-distance.pdf#page=6).
+The limiting encoding-memory ratio $2175/2651$ is not formalized; it follows from the recurrence in Section 5 of the [preprint](../../../papers/five-marks/Five-marks-and-one-missing-distance.pdf#page=6).

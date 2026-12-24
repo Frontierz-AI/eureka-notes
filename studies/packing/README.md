@@ -16,7 +16,7 @@ The table below records the entries as of 16 December 2026. The [earlier coordin
 
 ## Consecutive dominoes
 
-For each integer $k$ from 1 through $n$, place a rectangle of dimensions $k \times 2k$ inside a common square. The interiors must be disjoint. A rectangle may rotate by a quarter turn, keeping its edges parallel to the sides of the square.
+For each integer $k$ from 1 through $n$, place a rectangle of dimensions $k \times 2k$ inside a common square. The interiors must be disjoint, and a rectangle may rotate by a quarter turn, keeping its edges parallel to the sides of the square.
 
 | Rectangles | Lower bound on side | Verified side | Remaining gap |
 | ---: | ---: | ---: | ---: |
@@ -37,11 +37,11 @@ $$
 x+w\le x'\quad\Longrightarrow\quad \lfloor x\rfloor+w\le \lfloor x'\rfloor.
 $$
 
-Vertical separations and boundary constraints are preserved in the same way. Each pair retains a separating axis. Consequently, any packing of side $s$ yields one of side $\lfloor s\rfloor$. The area inequality now excludes every side below 285. The same argument gives the minimum of 235 for 43 rectangles.
+Vertical separations and boundary constraints are preserved in the same way, so each pair retains a separating axis and any packing of side $s$ yields one of side $\lfloor s\rfloor$. The area inequality now excludes every side below 285. The same argument gives the minimum of 235 for 43 rectangles.
 
 ### Seven smaller squares
 
-For 50 pieces the total area is 85,850. A square of side 293 has area 85,849. The [coordinates for side 294](dominoes/50-294.txt) therefore attain the minimum. The same rounding argument proves optimality in the six other cases below, under the axis-parallel convention.
+For 50 pieces the total area is 85,850, whereas a square of side 293 has area 85,849, so the [coordinates for side 294](dominoes/50-294.txt) attain the minimum. The same rounding argument proves optimality in the six other cases below, under the axis-parallel convention.
 
 The previous constructions and side lengths come from [Erich Friedman’s table](https://erich-friedman.github.io/packing/condominsqu/) as consulted on 15 December 2026. The last column gives the number of cells by which the pieces exceed the area of a square one unit smaller than the new side.
 

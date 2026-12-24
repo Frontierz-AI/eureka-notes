@@ -1,6 +1,6 @@
 # Running the checks
 
-This folder holds the programs, data and Lean files for four studies: [five-mark rulers](five-marks/README.md), [packing](packing/README.md), [sums of uniforms](uniform-sums/README.md) and [permutation X-rays](permutation-x-rays/README.md). The other studies keep their programs in Zenodo supplements. Their entries in the [paper index](../papers/README.md) give the commands.
+This folder holds the programs, data and Lean files for four studies: [five-mark rulers](five-marks/README.md), [packing](packing/README.md), [sums of uniforms](uniform-sums/README.md) and [permutation X-rays](permutation-x-rays/README.md). The other studies keep their programs in Zenodo supplements, and their entries in the [paper index](../papers/README.md) give the commands.
 
 With Python 3.10 or later and no other dependencies, run this command from the repository root.
 

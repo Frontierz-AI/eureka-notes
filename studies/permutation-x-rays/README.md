@@ -36,7 +36,7 @@ A cell $(i,j)$ costs $w_i+w_j$. Every doubly stochastic matrix has total cost $2
 | 12 | 2 | 8 | 5, 8 |
 | 13 | 1 | 4 | 7, 7 |
 
-These minima already cost $2(7+7+6+8)+4=60$. Every positive entry must therefore be in a minimizing cell. There is only one such cell in each row. The three adjacent positive entries are compatible with a unique realization. Its half-turn is $753928164$.
+These minima already cost $2(7+7+6+8)+4=60$. Every positive entry must therefore be in a minimizing cell. Each row has only one such cell, so the realization is unique although the X-ray has three adjacent positive entries. The half-turn of the permutation is $753928164$.
 
 ## Construction at equality
 
@@ -49,7 +49,7 @@ $$
 
 The endpoints $3k+2-2i$ and $c-2j$ run through the two parity classes of $k+1,\ldots,3k$. The X-ray is two on $[2k+1,3k]$ and $[5k+1,6k]$, one at $6k+1$, and zero elsewhere. The final run has length $k+1$. For $k=0$ the two intervals are empty.
 
-For the uniqueness argument, partition the indices into three consecutive groups of sizes $k$, $2k$, and $k+1$. Call the union of the first and last groups the exterior. It has $2k+1$ indices. In the exterior by exterior square only $(c,c)$ has an allowed label. Indeed, the first by first labels are too low, the first by last labels lie in the gap and the last by last labels start at $6k+1$.
+For the uniqueness argument, partition the indices into three consecutive groups of sizes $k$, $2k$, and $k+1$. Call the union of the first and last groups the exterior, which has $2k+1$ indices. In the exterior by exterior square only $(c,c)$ has an allowed label: the first by first labels are too low, the first by last labels lie in the gap and the last by last labels start at $6k+1$.
 
 The exterior rows must send at least one unit of mass to the exterior columns, so $(c,c)$ receives exactly one. The remaining $2k$ exterior rows saturate the $2k$ middle columns, so the middle square carries no mass. All other positive cells join an exterior index $e$ and a middle index $b$. With $s=e+b-1$, put $C=3k+2$ on the lower interval and $C=9k+3$ on the upper interval. The group is determined by $e$ alone or by $s$ alone.
 
@@ -57,9 +57,9 @@ $$
 (e+s+1-C)^2=2e^2+2(s+1)^2-b^2-2C(e+s+1)+C^2.
 $$
 
-Sum the identity with the cell masses as weights, omitting $(c,c)$. The right side is fixed. Each remaining index occurs with mass two across both axes, and each label has its prescribed mass. In the construction all the squares on the left vanish. They must therefore vanish for every positive cell of every feasible matrix. This forces $b=C-2e$ at every such cell, exactly the transpositions above. Unit row sums determine their entries.
+Sum the identity with the cell masses as weights, omitting $(c,c)$. The right side is fixed, because each remaining index occurs with mass two across both axes, and each label has its prescribed mass. In the construction all the squares on the left vanish, so they must vanish for every positive cell of every feasible matrix. This forces $b=C-2e$ at every such cell, exactly the transpositions above. Unit row sums determine their entries.
 
-For other orders, add a fixed point at the beginning as often as necessary. The first antidiagonal forces unit mass at the corner. Removing its row and column leaves the original matrix problem with each label shifted by two.
+For other orders, add a fixed point at the beginning as often as necessary. The first antidiagonal forces unit mass at the corner, and removing its row and column leaves the original matrix problem with each label shifted by two.
 
 ## Related work and status
 
