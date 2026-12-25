@@ -4,13 +4,13 @@ We welcome proposals for joint work in mathematics, the natural sciences, and as
 
 ## Research proposals
 
-A [research proposal](https://github.com/paugm/eureka-notes/issues/new?template=proposal.yml) should identify the question, the principal reference and the best result known to the contributor. For a proposed transfer, it helps to specify the hypothesis that is hardest to verify in the new setting. A special case in which the argument breaks down is often enough to delimit the problem.
+A [research proposal](https://github.com/Frontierz-AI/eureka-notes/issues/new?template=proposal.yml) should identify the question, the principal reference and the best result known to the contributor. For a proposed transfer, it helps to specify the hypothesis that is hardest to verify in the new setting. A special case in which the argument breaks down is often enough to delimit the problem.
 
 We agree on attribution, access to the evidence and the scope of the collaboration before circulating results. For restricted data, please cite the source and describe the conditions of access in the public proposal.
 
 ## Replications and corrections
 
-A [replication or correction](https://github.com/paugm/eureka-notes/issues/new?template=review.yml) should identify the statement and version concerned. For a numerical discrepancy, please include a reproducible input and the two results. For a gap in a proof, the relevant implication and a counterexample to that step suffice. We also welcome references to earlier work.
+A [replication or correction](https://github.com/Frontierz-AI/eureka-notes/issues/new?template=review.yml) should identify the statement and version concerned. For a numerical discrepancy, please include a reproducible input and the two results. For a gap in a proof, the relevant implication and a counterexample to that step suffice. We also welcome references to earlier work.
 
 Please say whether you worked from the statement alone or ran the published code, and which data or intermediate results you had seen. The [review protocol](METHOD.md#adversarial-review) explains the distinction.
 
