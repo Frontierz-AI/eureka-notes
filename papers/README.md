@@ -94,13 +94,13 @@ The bounds for 24 and 30 colors and those for every odd prime have proofs that c
 
 Check: `python3 verify.py certificates/*.txt` reads the eleven colorings, and each of its eleven lines ends with “0 monochromatic progressions”.
 
-[**Perfect systems of differences with blocks of size at least four**](https://zenodo.org/records/25488662/files/FortyTwo.pdf)
+[**Perfect systems of differences with blocks of size at least four**](https://zenodo.org/records/25706723/files/FortyTwo.pdf)
 
-Pau Garcia-Milà · 21 December 2026 · [DOI 10.5281/zenodo.25488662](https://doi.org/10.5281/zenodo.25488662) · [Source and checks](https://zenodo.org/records/25488662/files/FortyTwo.zip)
+Pau Garcia-Milà · 21 December 2026, version 1.1 of 28 December 2026 · [DOI 10.5281/zenodo.25706723](https://doi.org/10.5281/zenodo.25706723) · [Source and checks](https://zenodo.org/records/25706723/files/FortyTwo.zip)
 
-The integers from 1 to n can be partitioned into the differences within blocks of at least four integers for every n above 41 and for exactly 13 smaller values. Blocks of sizes four, five and six suffice whenever a partition exists. [Liu, Feng, Wang and Zhang](https://doi.org/10.1016/j.jcta.2026.106199) had asked whether every sufficiently long initial interval admits one.
+The integers from 1 to n can be partitioned into the differences within blocks of at least four integers for every n above 41 and for exactly 13 smaller values. Blocks of sizes four, five and six suffice whenever a partition exists. [Liu, Feng, Wang and Zhang](https://doi.org/10.1016/j.jcta.2026.106199) had asked whether every sufficiently long initial interval admits one. The same article settles the case in which n is a multiple of six, and 69 of the systems from which the construction starts are theirs.
 
-The supplement includes a Lean proof of Theorem 1 and a viewer for the constructions.
+The supplement includes a Lean proof of Theorem 1 and a viewer for the constructions. [Version 1.0](https://doi.org/10.5281/zenodo.25488662) is dated 21 December 2026.
 
 Checks, in the `FortyTwo` directory: the first 28 lines of `python3 -B descending.py` cover the excluded lengths below 42. `python3 -B construir.py 530 --out example-530.txt` constructs 85 blocks of size four and two of size five, whose differences cover 1 to 530 exactly once.
 
