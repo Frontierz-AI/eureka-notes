@@ -8,6 +8,14 @@ To repeat the checks of a preprint, download the supplement linked beside its DO
 
 ## Preprints
 
+[**The linear term for averaged Sidon sets**](https://zenodo.org/records/25764624/files/Linear-term.pdf)
+
+Pau Garcia-Milà · 29 December 2026 · [DOI 10.5281/zenodo.25764624](https://doi.org/10.5281/zenodo.25764624) · [Source and checks](https://zenodo.org/records/25764624/files/Linear-term.zip)
+
+For every $t \geq 32768$ there is a random set of exactly $t$ integers from 0 to $N$ with at most one expected pair at each positive difference and $N < t^2 - (4\sqrt{2}/3)t^{3/2} + (16/9)t - (2t)^{3/4}/50$. The linear coefficient was 86/9 in [Averaged differences of random sets](https://doi.org/10.5281/zenodo.25236271). Filip Majchrzak [lowered it to 2.4391…](https://doi.org/10.5281/zenodo.25668506) for large $t$, with samples that repeat each difference at most 96 times, and [proved](https://doi.org/10.5281/zenodo.25703283) that it cannot be less than 16/9. The construction given here has no bound on the repetitions in one sample. The argument has been reviewed internally.
+
+Checks: `python3 -B pairs.py`, `python3 -B constants.py` and `python3 -B enclose.py` (`checked.txt`) repeat the table of Section 8 and cover particular cases of Lemmas 5 and 6 and of the estimates.
+
 [**Vacancies after random greedy matching in regular hypergraphs of bounded codegree**](https://zenodo.org/records/25572214/files/Vacancies.pdf)
 
 Pau Garcia-Milà · 23 December 2026 · [DOI 10.5281/zenodo.25572214](https://doi.org/10.5281/zenodo.25572214)
