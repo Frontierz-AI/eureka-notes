@@ -8,6 +8,14 @@ To repeat the checks of a preprint, download the supplement linked beside its DO
 
 ## Preprints
 
+[**Explicit lower bounds for the diameter of Sidon sets**](https://zenodo.org/records/25773358/files/Sidon-diameter.pdf)
+
+Pau Garcia-Milà · 30 December 2026 · [DOI 10.5281/zenodo.25773358](https://doi.org/10.5281/zenodo.25773358) · [Source and checks](https://zenodo.org/records/25773358/files/Sidon-diameter.zip)
+
+For every $t \geq 32768$, the diameter of a Sidon set with $t$ elements is greater than $t^2 - (4\sqrt{2}/3)t^{3/2} + (14/9)t$ and greater than $t^2 - (4\sqrt{2}/3)t^{3/2} + (16/9)t - (8/27)(2t)^{5/6} - 4(2t)^{3/4} - 1$. For $N \geq 2^{30}$, a Sidon subset of $\lbrace 1, \dots, N\rbrace$ has fewer than $\sqrt{N} + (2\sqrt{2}/3)N^{1/4} + 1/9$ elements. The largest earlier coefficients of $t$ with explicit constants were 10/9, by [Moenius](https://doi.org/10.5281/zenodo.25231692), and 7/6, by [Filip Majchrzak](https://doi.org/10.5281/zenodo.25663983). Majchrzak also [proved 16/9](https://doi.org/10.5281/zenodo.25703283) for a larger class of random sets of fixed size, with an error $O(t^{11/12})$ whose constant is not given. The argument has been reviewed internally.
+
+Checks: `python3 -B renewal.py`, `python3 -B windows.py`, `python3 -B finite.py` and `python3 -B compare.py` (`checked.txt`) compute the two tables and test most of the constants and inequalities of the proofs.
+
 [**The linear term for averaged Sidon sets**](https://zenodo.org/records/25764624/files/Linear-term.pdf)
 
 Pau Garcia-Milà · 29 December 2026 · [DOI 10.5281/zenodo.25764624](https://doi.org/10.5281/zenodo.25764624) · [Source and checks](https://zenodo.org/records/25764624/files/Linear-term.zip)
