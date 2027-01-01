@@ -8,6 +8,14 @@ To repeat the checks of a preprint, download the supplement linked beside its DO
 
 ## Preprints
 
+[**Floor dominance and weak submajorization**](https://zenodo.org/records/25875551/files/Floor-dominance.pdf)
+
+Pau Garcia-Milà · 1 January 2027 · [DOI 10.5281/zenodo.25875551](https://doi.org/10.5281/zenodo.25875551) · [Source and checks](https://zenodo.org/records/25875551/files/Floor-dominance.zip)
+
+Let $a_1 \geq \dots \geq a_m \geq 0$ and $b_1 \geq \dots \geq b_m \geq 0$ be real numbers such that $\sum_i \lfloor a_i x \rfloor \geq \sum_i \lfloor b_i x \rfloor$ for every $x > 0$. Then $a_1 + \dots + a_k \geq b_1 + \dots + b_k$ if $k \leq 3$ or $k = m$. If $4 \leq k < m$ this can fail, even for integers. [Amir Shachar](https://arxiv.org/abs/2612.49719v1) had proved these inequalities for $m = 2$, had given a counterexample for $m = 5$ and had left $m = 3$ and $m = 4$ open. When the numbers are the heights of the positive roots at two dominant weights of a simple Lie algebra, Shachar had proved the inequalities in types $A_2$ and $A_3$. They also hold in types $B_2$ and $G_2$, and there are counterexamples in type $A_r$ for $r \geq 60$, $B_r$ for $r \geq 86$, $C_r$ for $r \geq 72$ and $D_r$ for $r \geq 73$. Blake Stone independently gave counterexamples in type A from rank 2,703,301 on, in a [preprint of the same day](https://github.com/blakestone-x/math/tree/b557f6fc7720592396f321b9471ab3b1a0aed8ff/Representation-Theory/Kelvin-Shachar-Type-A-Floor-Dominance-Weak-Submajorization-Counterexamples-All-Large-Ranks-20270101). The smallest ranks are not known. The argument has been reviewed internally.
+
+Checks: `python3 -B boxes.py`, `python3 -B windows.py` and `python3 -B heights.py` (`checked.txt`). The case $k = 3$ depends on a lemma that the first two prove by computer, in different ways. The third checks the counterexamples.
+
 [**Explicit lower bounds for the diameter of Sidon sets**](https://zenodo.org/records/25773358/files/Sidon-diameter.pdf)
 
 Pau Garcia-Milà · 30 December 2026 · [DOI 10.5281/zenodo.25773358](https://doi.org/10.5281/zenodo.25773358) · [Source and checks](https://zenodo.org/records/25773358/files/Sidon-diameter.zip)
